@@ -1,0 +1,1351 @@
+{
+ "generated": "2026-12-09",
+ "total": 168,
+ "note": "adapter = recorded on-device recipe; one file adapters/<pkg>.json per app",
+ "apps": [
+  {
+   "package": "com.past9.phoneaos",
+   "brand": "Agent",
+   "category": "ai",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.box.gallery",
+   "brand": "Box",
+   "category": "ai",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.openai.chatgpt",
+   "brand": "ChatGPT",
+   "category": "ai",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.anthropic.claude",
+   "brand": "Claude",
+   "category": "ai",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.deepseek.chat",
+   "brand": "DeepSeek",
+   "category": "ai",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.moonshot.kimichat",
+   "brand": "Kimi",
+   "category": "ai",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.ojassoft.astrosage",
+   "brand": "AstroSage",
+   "category": "astrology",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.bhfl",
+   "brand": "Bajaj Finance",
+   "category": "banking",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.csam.icici.bank.imobile",
+   "brand": "ICICI iMobile",
+   "category": "banking",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.kotak.bank.mobile",
+   "brand": "Kotak Bank",
+   "category": "banking",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.rblbank.mobank",
+   "brand": "RBL MoBank",
+   "category": "banking",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.ril.ajio",
+   "brand": "AJIO",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.amazon.mShop.android.shopping",
+   "brand": "Amazon",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.flipkart.android",
+   "brand": "Flipkart",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.rewardstyle.liketoknowit",
+   "brand": "LTK",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.lenskart.app",
+   "brand": "Lenskart",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.myntra.android",
+   "brand": "Myntra",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.olx.southasia",
+   "brand": "OLX",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.ownly.customer",
+   "brand": "Ownly",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.savesage.club",
+   "brand": "Savesage",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.tul.tatacliq",
+   "brand": "Tata CLiQ",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.tatadigital.tcp",
+   "brand": "Tata Neu",
+   "category": "commerce",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.creditcard.onecard",
+   "brand": "OneCard",
+   "category": "credit",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.rbl.rblmycard",
+   "brand": "RBL MyCard",
+   "category": "credit",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "cards.uni.app.credit",
+   "brand": "Uni Card",
+   "category": "credit",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.github.android",
+   "brand": "GitHub",
+   "category": "dev",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.cpplusworld.ezykamp",
+   "brand": "EzyKamp",
+   "category": "education",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.dreamplug.androidapp",
+   "brand": "CRED",
+   "category": "finance",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.paisabazaar",
+   "brand": "Paisabazaar",
+   "category": "finance",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.zeta.android",
+   "brand": "Zeta",
+   "category": "finance",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.burgerking.android",
+   "brand": "Burger King",
+   "category": "food",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.Dominos",
+   "brand": "Domino's",
+   "category": "food",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.done.faasos",
+   "brand": "Faasos",
+   "category": "food",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.il.mcdelivery",
+   "brand": "McDonald's",
+   "category": "food",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.swiggy.android",
+   "brand": "Swiggy",
+   "category": "food",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.application.zomato",
+   "brand": "Zomato",
+   "category": "food",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.application.zomato.district",
+   "brand": "Zomato District",
+   "category": "food",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.digilocker.android",
+   "brand": "DigiLocker",
+   "category": "govt",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.digiyatra.org",
+   "brand": "DigiYatra",
+   "category": "govt",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.nhai.rajmargyatra",
+   "brand": "RajmargYatra",
+   "category": "govt",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.gov.uidai.mAadhaarPlus",
+   "brand": "mAadhaar",
+   "category": "govt",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.bigbasket.mobileapp",
+   "brand": "BigBasket",
+   "category": "grocery",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.grofers.customerapp",
+   "brand": "Blinkit",
+   "category": "grocery",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.zeptoconsumerapp",
+   "brand": "Zepto",
+   "category": "grocery",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.fitbit.FitbitMobile",
+   "brand": "Fitbit",
+   "category": "health",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.aranoah.healthkart.plus",
+   "brand": "HealthKart",
+   "category": "health",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.mobond.mindicator",
+   "brand": "Mindicator",
+   "category": "health",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.binance.dev",
+   "brand": "Binance",
+   "category": "investing",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.upstox.app",
+   "brand": "Upstox",
+   "category": "investing",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.zerodha.kite3",
+   "brand": "Zerodha Kite",
+   "category": "investing",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.tplink.tether",
+   "brand": "TP-Link",
+   "category": "iot",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.caratlane.android",
+   "brand": "CaratLane",
+   "category": "jewellery",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "co.giva.jewellery",
+   "brand": "GIVA",
+   "category": "jewellery",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.bgfa",
+   "brand": "Bhagavad Gita",
+   "category": "knowledge",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.deepstash",
+   "brand": "Deepstash",
+   "category": "knowledge",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.vedapath.app",
+   "brand": "Vedapath",
+   "category": "knowledge",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.theporter.android.customerapp",
+   "brand": "Porter",
+   "category": "logistics",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.amazon.mp3",
+   "brand": "Amazon Music",
+   "category": "media",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.startv.hotstar",
+   "brand": "JioHotstar",
+   "category": "media",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.netflix.mediaclient",
+   "brand": "Netflix",
+   "category": "media",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.amazon.avod.thirdpartyclient",
+   "brand": "Prime Video",
+   "category": "media",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.spotify.music",
+   "brand": "Spotify",
+   "category": "media",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.videolan.vlc",
+   "brand": "VLC",
+   "category": "media",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.anthropic.aibo",
+   "brand": "Aibo",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.furlenco.android",
+   "brand": "Android",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.chromecast.app",
+   "brand": "App",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.zomunk.application",
+   "brand": "Application",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.altruist.BajajExperia",
+   "brand": "Bajajexperia",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.blinkit.bistro",
+   "brand": "Bistro",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.bt.bms",
+   "brand": "Bms",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.wear.companion",
+   "brand": "Companion",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.contactkeys",
+   "brand": "Contactkeys",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.wispr.flowapp",
+   "brand": "Flowapp",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.delphicoder.flud",
+   "brand": "Flud",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "easy.sudoku.puzzle.solver.free",
+   "brand": "Free",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.tailscale.ipn",
+   "brand": "Ipn",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "naukriApp.appModules.login",
+   "brand": "Login",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.magazines",
+   "brand": "Magazines",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.palmonas",
+   "brand": "Palmonas",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.phonegap.rxpal",
+   "brand": "Rxpal",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.safetycore",
+   "brand": "Safetycore",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.flipkart.seller",
+   "brand": "Seller",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.Splitwise.SplitwiseMobile",
+   "brand": "Splitwisemobile",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.facebook.stella",
+   "brand": "Stella",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.pika.superwallpaper",
+   "brand": "Superwallpaper",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.labs.language.tailwind",
+   "brand": "Tailwind",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.translate",
+   "brand": "Translate",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "free.vpn.unblock.proxy.turbovpn",
+   "brand": "Turbovpn",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.ai.venice",
+   "brand": "Venice",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.walletnfcrel",
+   "brand": "Walletnfcrel",
+   "category": "other",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "in.org.npci.upiapp",
+   "brand": "BHIM UPI",
+   "category": "payments",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.nbu.paisa.user",
+   "brand": "Google Pay",
+   "category": "payments",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.mobikwik_new",
+   "brand": "MobiKwik",
+   "category": "payments",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.phonepe.app",
+   "brand": "PhonePe",
+   "category": "payments",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.adobe.scan.android",
+   "brand": "Adobe Scan",
+   "category": "productivity",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.microsoft.office.excel",
+   "brand": "Excel",
+   "category": "productivity",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.keep",
+   "brand": "Keep",
+   "category": "productivity",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.microsoft.office.outlook",
+   "brand": "Outlook",
+   "category": "productivity",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.microsoft.teams",
+   "brand": "Teams",
+   "category": "productivity",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.nobroker.app",
+   "brand": "NoBroker",
+   "category": "realestate",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.app.nobrokerhood",
+   "brand": "NoBrokerHood",
+   "category": "realestate",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.authenticator2",
+   "brand": "Google Auth",
+   "category": "security",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.azure.authenticator",
+   "brand": "MS Authenticator",
+   "category": "security",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "oracle.idm.mobile.authenticator",
+   "brand": "Oracle Auth",
+   "category": "security",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.urbanclap.urbanclap",
+   "brand": "Urban Company",
+   "category": "services",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.wedmegood.planner",
+   "brand": "WedMeGood",
+   "category": "services",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "yesmadamservices.app.com.yesmadamservices",
+   "brand": "YesMadam",
+   "category": "services",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.facebook.adsmanager",
+   "brand": "FB Ads Manager",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.facebook.pages.app",
+   "brand": "FB Pages",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.facebook.katana",
+   "brand": "Facebook",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.instagram.android",
+   "brand": "Instagram",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.linkedin.android",
+   "brand": "LinkedIn",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.facebook.orca",
+   "brand": "Messenger",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.reddit.frontpage",
+   "brand": "Reddit",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.telegram.messenger",
+   "brand": "Telegram",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.truecaller",
+   "brand": "Truecaller",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.whatsapp",
+   "brand": "WhatsApp",
+   "category": "social",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.myairtelapp",
+   "brand": "Airtel",
+   "category": "telecom",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.jio.home",
+   "brand": "JioHome",
+   "category": "telecom",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.jio.myjio",
+   "brand": "MyJio",
+   "category": "telecom",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.agoda.mobile.consumer",
+   "brand": "Agoda",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.bets.airindia.ui",
+   "brand": "Air India",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.airbnb.android",
+   "brand": "Airbnb",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "app.away.travel",
+   "brand": "Away",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.cleartrip.android",
+   "brand": "Cleartrip",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.easemytrip.android",
+   "brand": "EaseMyTrip",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.goibibo",
+   "brand": "Goibibo",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.cris.aikyam",
+   "brand": "IRCTC RailConnect",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.makemytrip",
+   "brand": "MakeMyTrip",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.marriott.mrt",
+   "brand": "Marriott",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.vistana.app.marriott",
+   "brand": "Marriott Vacations",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.olacabs.customer",
+   "brand": "Ola",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.rapido.passenger",
+   "brand": "Rapido",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "net.skyscanner.android.main",
+   "brand": "Skyscanner",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.ubercab",
+   "brand": "Uber",
+   "category": "travel",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.mozilla.firefox",
+   "brand": "Firefox",
+   "category": "utility",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.torproject.torbrowser",
+   "brand": "Tor Browser",
+   "category": "utility",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.peoplestrong.alt.organise",
+   "brand": "PeopleStrong",
+   "category": "work",
+   "tier": "intent",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "io.github.mangi.eta",
+   "brand": "Eta",
+   "category": "ai",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.bard",
+   "brand": "Gemini",
+   "category": "ai",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.localllm.app",
+   "brand": "Local LLM",
+   "category": "ai",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.niki914.zafiro",
+   "brand": "Zafiro",
+   "category": "ai",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.mgmotor.customerapp",
+   "brand": "MG Motor",
+   "category": "auto",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.saicmotor.iov.india",
+   "brand": "MG iSMART",
+   "category": "auto",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "moe.shizuku.privileged.api",
+   "brand": "Shizuku",
+   "category": "dev",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.termux",
+   "brand": "Termux",
+   "category": "dev",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.jpl.jiomart",
+   "brand": "JioMart",
+   "category": "grocery",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "namo.social.app",
+   "brand": "NAMO",
+   "category": "knowledge",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.chromium.webapk.a39861755e2ba1112_v2",
+   "brand": "A39861755E2Ba1112_V2",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.chromium.webapk.ab51343737117d8f9_v2",
+   "brand": "Ab51343737117D8F9_V2",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.amazon.sellermobile.android",
+   "brand": "Android",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.torproject.android",
+   "brand": "Android",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.termux.api",
+   "brand": "Api",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "tv.cleanyour.app",
+   "brand": "App",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.termux.boot",
+   "brand": "Boot",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.cloudconsole",
+   "brand": "Cloudconsole",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "top.tinysoft.fakegps",
+   "brand": "Fakegps",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.omarqaterge.hermesmobile",
+   "brand": "Hermesmobile",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.subscriptions.red",
+   "brand": "Red",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.arkanefans.servllama",
+   "brand": "Servllama",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.teslor.sms_telebot",
+   "brand": "Sms_Telebot",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "namo.social.app.test",
+   "brand": "Test",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.termux.widget",
+   "brand": "Widget",
+   "category": "other",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.docs.editors.docs",
+   "brand": "Google Docs",
+   "category": "productivity",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.docs.editors.sheets",
+   "brand": "Sheets",
+   "category": "productivity",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "com.google.android.apps.docs.editors.slides",
+   "brand": "Slides",
+   "category": "productivity",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "vladyslavpohrebniakov.txtpad",
+   "brand": "TxtPad",
+   "category": "productivity",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  },
+  {
+   "package": "org.woheller69.browser",
+   "brand": "Browser",
+   "category": "utility",
+   "tier": "ui",
+   "status": "pending",
+   "actions": 0
+  }
+ ]
+}

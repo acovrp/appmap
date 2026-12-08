@@ -1,0 +1,35 @@
+{
+ "schema": "appmap-adapter/1",
+ "actions": [
+  {
+   "id": "search",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.example.app"
+    },
+    {
+     "do": "wait",
+     "sec": 6
+    },
+    {
+     "do": "tap",
+     "text": "Search"
+    },
+    {
+     "do": "type",
+     "arg": "query"
+    },
+    {
+     "do": "wait",
+     "sec": 4
+    },
+    {
+     "do": "read",
+     "match": "\u20b9",
+     "limit": 25
+    }
+   ]
+  }
+ ]
+}
