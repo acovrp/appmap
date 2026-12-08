@@ -1,0 +1,58 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.airbnb.android",
+  "name": "Airbnb",
+  "category": "travel"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "airbnb",
+   "com.airbnb.android",
+   "com.airbnb.android.braintree",
+   "com.airbnb.android.braintree.checkout.add.paypal",
+   "com.airbnb.android.braintree.paymentoptions",
+   "com.airbnb.android.development"
+  ],
+  "main": "com.airbnb.android/.feat.splashscreen.SplashScreenActivity"
+ },
+ "actions": [
+  {
+   "id": "search_trips",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_bookings",
+   "title": "My bookings",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.airbnb.android.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

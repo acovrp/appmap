@@ -1,0 +1,38 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "in.gov.uidai.mAadhaarPlus",
+  "name": "mAadhaar",
+  "category": "govt"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "genericidp",
+   "maadhaar",
+   "recaptcha"
+  ],
+  "main": "in.gov.uidai.mAadhaarPlus/.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "list_documents",
+   "title": "Documents",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py in.gov.uidai.mAadhaarPlus.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

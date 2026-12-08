@@ -1,0 +1,40 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.nhai.rajmargyatra",
+  "name": "RajmargYatra",
+  "category": "govt"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "fb445733027733821",
+   "fbconnect",
+   "genericidp",
+   "razorpay",
+   "recaptcha"
+  ],
+  "main": "com.nhai.rajmargyatra/.SplashScreenActivity"
+ },
+ "actions": [
+  {
+   "id": "list_documents",
+   "title": "Documents",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.nhai.rajmargyatra.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

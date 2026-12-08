@@ -960,7 +960,6 @@
    "category": "grocery",
    "tier": "intent",
    "schemes": [
-    "BL7SLBELGJFMQGVLXHRH",
     "amzn",
     "juspay",
     "juspayexternalapp",

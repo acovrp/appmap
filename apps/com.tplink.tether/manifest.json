@@ -1,0 +1,37 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.tplink.tether",
+  "name": "TP-Link",
+  "category": "iot"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "tplink",
+   "tplinktether"
+  ],
+  "main": "com.tplink.tether/.WelcomeActivity"
+ },
+ "actions": [
+  {
+   "id": "list_devices",
+   "title": "Devices",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.tplink.tether.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

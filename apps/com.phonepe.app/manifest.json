@@ -1,0 +1,53 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.phonepe.app",
+  "name": "PhonePe",
+  "category": "payments"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "bbps",
+   "bharatconnect",
+   "juspay",
+   "phonepe",
+   "ppe",
+   "upi"
+  ],
+  "main": "com.phonepe.app/.launch.core.main.ui.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "get_balance",
+   "title": "Balance",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_transactions",
+   "title": "Transactions",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.phonepe.app.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

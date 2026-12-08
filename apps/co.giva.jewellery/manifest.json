@@ -1,0 +1,57 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "co.giva.jewellery",
+  "name": "GIVA",
+  "category": "jewellery"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "fbconnect",
+   "givaapp",
+   "juspay",
+   "juspayexternalapp",
+   "razorpay"
+  ],
+  "main": "co.giva.jewellery/.MainActivityDefault"
+ },
+ "actions": [
+  {
+   "id": "search_products",
+   "title": "Search products",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_cart",
+   "title": "Cart",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py co.giva.jewellery.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

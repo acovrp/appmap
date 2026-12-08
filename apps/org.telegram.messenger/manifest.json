@@ -1,0 +1,53 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "org.telegram.messenger",
+  "name": "Telegram",
+  "category": "social"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "tc",
+   "tg",
+   "tgb",
+   "ton",
+   "tonsite",
+   "wear"
+  ],
+  "main": "org.telegram.messenger/.DefaultIcon"
+ },
+ "actions": [
+  {
+   "id": "list_chats",
+   "title": "Chats",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "send_message",
+   "title": "Send message",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": false,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py org.telegram.messenger.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

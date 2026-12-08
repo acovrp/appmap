@@ -1,0 +1,53 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.myairtelapp",
+  "name": "Airtel",
+  "category": "telecom"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "amzn",
+   "bbps",
+   "juspay",
+   "moengage",
+   "myairtel",
+   "tagmanager.c.com.myairtelapp"
+  ],
+  "main": "com.myairtelapp/.home.views.activities.SplashScreenActivityAlias"
+ },
+ "actions": [
+  {
+   "id": "get_plan",
+   "title": "Plan",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_usage",
+   "title": "Usage",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.myairtelapp.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

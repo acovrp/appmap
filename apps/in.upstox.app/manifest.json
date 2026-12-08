@@ -1,0 +1,51 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "in.upstox.app",
+  "name": "Upstox",
+  "category": "investing"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "moengage",
+   "plotline-a1048",
+   "upstox",
+   "upstoxpay"
+  ],
+  "main": "in.upstox.app/in.upstox.pro.beta.app.UpstoxMainActivity"
+ },
+ "actions": [
+  {
+   "id": "get_portfolio",
+   "title": "Portfolio",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_positions",
+   "title": "Positions",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py in.upstox.app.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

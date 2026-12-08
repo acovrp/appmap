@@ -1,0 +1,36 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "org.digiyatra.org",
+  "name": "DigiYatra",
+  "category": "govt"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "dyprod"
+  ],
+  "main": "org.digiyatra.org/.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "list_documents",
+   "title": "Documents",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py org.digiyatra.org.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

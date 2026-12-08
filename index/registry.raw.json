@@ -1696,7 +1696,6 @@
    "package": "com.zeptoconsumerapp",
    "main": "com.zeptoconsumerapp/.MainActivity",
    "schemes": [
-    "BL7SLBELGJFMQGVLXHRH",
     "amzn",
     "juspay",
     "juspayexternalapp",

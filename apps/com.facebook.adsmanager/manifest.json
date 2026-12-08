@@ -1,0 +1,49 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.facebook.adsmanager",
+  "name": "FB Ads Manager",
+  "category": "social"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "fb-ama",
+   "mwassobloks-reauth"
+  ],
+  "main": "com.facebook.adsmanager/.AdsManagerLoginActivity"
+ },
+ "actions": [
+  {
+   "id": "list_chats",
+   "title": "Chats",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "send_message",
+   "title": "Send message",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": false,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.facebook.adsmanager.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

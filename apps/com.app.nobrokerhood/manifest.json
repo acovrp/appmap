@@ -1,0 +1,46 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.app.nobrokerhood",
+  "name": "NoBrokerHood",
+  "category": "realestate"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "com.app.nobrokerhood",
+   "genericidp",
+   "nobrokerhood",
+   "razorpay",
+   "recaptcha",
+   "tagmanager.c.com.app.nobrokerhood"
+  ],
+  "main": "com.app.nobrokerhood/.features.dynamicicon.launcher.DefaultIconAlias"
+ },
+ "actions": [
+  {
+   "id": "search_listings",
+   "title": "Search listings",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.app.nobrokerhood.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

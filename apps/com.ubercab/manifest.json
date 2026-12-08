@@ -1,0 +1,58 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.ubercab",
+  "name": "Uber",
+  "category": "travel"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "adyen3ds2",
+   "braintree-paypal-connect-fallback.com.ubercab",
+   "braintree-paypal-connect.com.ubercab",
+   "braintree-venmo-connect.com.ubercab",
+   "com.ubercab",
+   "com.ubercab.payment.provider.callback"
+  ],
+  "main": "com.ubercab/.presidio.app.core.root.RootActivity"
+ },
+ "actions": [
+  {
+   "id": "search_trips",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_bookings",
+   "title": "My bookings",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.ubercab.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

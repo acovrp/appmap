@@ -1,0 +1,34 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.mgmotor.customerapp",
+  "name": "MG Motor",
+  "category": "auto"
+ },
+ "capabilities": {
+  "tier": "ui",
+  "lane": "appmap_screen",
+  "deeplinks": [],
+  "main": "com.mgmotor.customerapp/.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "get_vehicle_status",
+   "title": "Vehicle status",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.mgmotor.customerapp.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

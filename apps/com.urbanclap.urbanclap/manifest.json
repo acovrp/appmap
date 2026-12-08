@@ -1,0 +1,46 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.urbanclap.urbanclap",
+  "name": "Urban Company",
+  "category": "services"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "amzn",
+   "fb1566066270342195",
+   "fbconnect",
+   "juspay",
+   "juspayexternalapp",
+   "urbanclap"
+  ],
+  "main": "com.urbanclap.urbanclap/.core.app_icon.NormalUser"
+ },
+ "actions": [
+  {
+   "id": "search_services",
+   "title": "Search services",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.urbanclap.urbanclap.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

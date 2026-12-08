@@ -1,0 +1,43 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "yesmadamservices.app.com.yesmadamservices",
+  "name": "YesMadam",
+  "category": "services"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "fbconnect",
+   "mailto",
+   "otpless.bx8liyc01yxpf4obna7o"
+  ],
+  "main": "yesmadamservices.app.com.yesmadamservices/.PrimaryIconActivity"
+ },
+ "actions": [
+  {
+   "id": "search_services",
+   "title": "Search services",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py yesmadamservices.app.com.yesmadamservices.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

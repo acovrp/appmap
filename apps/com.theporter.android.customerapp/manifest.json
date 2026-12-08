@@ -1,0 +1,53 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.theporter.android.customerapp",
+  "name": "Porter",
+  "category": "logistics"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "apxor",
+   "com.theporter.android.customerapp.apxor",
+   "fbconnect",
+   "genericidp",
+   "geo",
+   "juspay"
+  ],
+  "main": "com.theporter.android.customerapp/.RootActivity"
+ },
+ "actions": [
+  {
+   "id": "track_shipment",
+   "title": "Track",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": false,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_orders",
+   "title": "Orders",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.theporter.android.customerapp.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

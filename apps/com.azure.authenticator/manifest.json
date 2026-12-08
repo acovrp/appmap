@@ -1,0 +1,41 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.azure.authenticator",
+  "name": "MS Authenticator",
+  "category": "security"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "authapp",
+   "microsoft-authenticator",
+   "ms-msa",
+   "msauth",
+   "mspasskey",
+   "openid"
+  ],
+  "main": "com.azure.authenticator/.ui.LaunchActivity"
+ },
+ "actions": [
+  {
+   "id": "list_codes",
+   "title": "List codes",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.azure.authenticator.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "org.altruist.BajajExperia",
+  "name": "Bajajexperia",
+  "category": "other"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "BajajServiceAppUAT",
+   "app",
+   "bajajpayupi",
+   "bajajsuperapp",
+   "fbconnect",
+   "intent"
+  ],
+  "main": "org.altruist.BajajExperia/com.bfl.superapp.onboarding.revamp.activity.DefaultTheme"
+ },
+ "actions": [
+  {
+   "id": "search",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_profile",
+   "title": "Profile",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py org.altruist.BajajExperia.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

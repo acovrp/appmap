@@ -1,0 +1,48 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.jio.home",
+  "name": "JioHome",
+  "category": "telecom"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "https://jiohomeliving.page.link"
+  ],
+  "main": "com.jio.home/.cleanarchitecture.common.screen.JioHomeLaunchActivity"
+ },
+ "actions": [
+  {
+   "id": "get_plan",
+   "title": "Plan",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_usage",
+   "title": "Usage",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.jio.home.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "net.skyscanner.android.main",
+  "name": "Skyscanner",
+  "category": "travel"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "skyscanner"
+  ],
+  "main": "net.skyscanner.android.main/net.skyscanner.shell.ui.activity.SplashActivity"
+ },
+ "actions": [
+  {
+   "id": "search_trips",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_bookings",
+   "title": "My bookings",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py net.skyscanner.android.main.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

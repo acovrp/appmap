@@ -1,0 +1,37 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.deepseek.chat",
+  "name": "DeepSeek",
+  "category": "ai"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "com.deepseek.chat",
+   "dpsk"
+  ],
+  "main": "com.deepseek.chat/.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "send_prompt",
+   "title": "Send a prompt",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": false,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.deepseek.chat.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

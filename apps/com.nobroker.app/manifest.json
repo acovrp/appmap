@@ -1,0 +1,46 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.nobroker.app",
+  "name": "NoBroker",
+  "category": "realestate"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "com.nobroker.app",
+   "fbconnect",
+   "genericidp",
+   "io.rzp",
+   "moengage",
+   "nobroker"
+  ],
+  "main": "com.nobroker.app/.activities.DefaultLauncher"
+ },
+ "actions": [
+  {
+   "id": "search_listings",
+   "title": "Search listings",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.nobroker.app.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

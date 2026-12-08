@@ -1,0 +1,39 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "oracle.idm.mobile.authenticator",
+  "name": "Oracle Auth",
+  "category": "security"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "oma",
+   "oracleauthenticator",
+   "oraclemobileauthenticator",
+   "otpauth"
+  ],
+  "main": "oracle.idm.mobile.authenticator/.ui.SplashActivity"
+ },
+ "actions": [
+  {
+   "id": "list_codes",
+   "title": "List codes",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py oracle.idm.mobile.authenticator.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

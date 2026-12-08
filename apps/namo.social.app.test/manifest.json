@@ -1,0 +1,51 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "namo.social.app.test",
+  "name": "Test",
+  "category": "other"
+ },
+ "capabilities": {
+  "tier": "ui",
+  "lane": "appmap_screen",
+  "deeplinks": [],
+  "main": "namo.social.app.test/com.onenamo.app.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "search",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_profile",
+   "title": "Profile",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py namo.social.app.test.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

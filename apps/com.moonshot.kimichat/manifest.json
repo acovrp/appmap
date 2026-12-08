@@ -1,0 +1,36 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.moonshot.kimichat",
+  "name": "Kimi",
+  "category": "ai"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "kimi"
+  ],
+  "main": "com.moonshot.kimichat/.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "send_prompt",
+   "title": "Send a prompt",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": false,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.moonshot.kimichat.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

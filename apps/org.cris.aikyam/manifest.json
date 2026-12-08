@@ -1,0 +1,55 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "org.cris.aikyam",
+  "name": "IRCTC RailConnect",
+  "category": "travel"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "fot",
+   "swiggy",
+   "zomato"
+  ],
+  "main": "org.cris.aikyam/com.example.aikyam.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "search_trips",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_bookings",
+   "title": "My bookings",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py org.cris.aikyam.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

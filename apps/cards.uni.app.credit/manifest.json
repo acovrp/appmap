@@ -1,0 +1,50 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "cards.uni.app.credit",
+  "name": "Uni Card",
+  "category": "credit"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "fbconnect",
+   "uni",
+   "uniapp"
+  ],
+  "main": "cards.uni.app.credit/club.uni.uni_app.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "card_summary",
+   "title": "Card summary",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_transactions",
+   "title": "Transactions",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py cards.uni.app.credit.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "org.woheller69.browser",
+  "name": "Browser",
+  "category": "utility"
+ },
+ "capabilities": {
+  "tier": "ui",
+  "lane": "appmap_screen",
+  "deeplinks": [],
+  "main": "org.woheller69.browser/de.baumann.browser.activity.BrowserActivity"
+ },
+ "actions": [
+  {
+   "id": "search",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_profile",
+   "title": "Profile",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py org.woheller69.browser.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

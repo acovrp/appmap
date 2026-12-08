@@ -1,0 +1,70 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "in.burgerking.android",
+  "name": "Burger King",
+  "category": "food"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "amzn",
+   "burgerking",
+   "fb123456789012345",
+   "fbconnect",
+   "genericidp",
+   "juspay"
+  ],
+  "main": "in.burgerking.android/.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "search_restaurants",
+   "title": "Search restaurants",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_orders",
+   "title": "Orders",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_menu",
+   "title": "Menu",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py in.burgerking.android.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

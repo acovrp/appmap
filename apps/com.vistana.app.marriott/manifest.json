@@ -1,0 +1,54 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.vistana.app.marriott",
+  "name": "Marriott Vacations",
+  "category": "travel"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "cs-com.vistana.app.marriott",
+   "mvcapp"
+  ],
+  "main": "com.vistana.app.marriott/com.vistana.app.modules.intro.view.SplashActivity"
+ },
+ "actions": [
+  {
+   "id": "search_trips",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_bookings",
+   "title": "My bookings",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.vistana.app.marriott.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

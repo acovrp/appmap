@@ -1,0 +1,37 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.digilocker.android",
+  "name": "DigiLocker",
+  "category": "govt"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "genericidp",
+   "recaptcha"
+  ],
+  "main": "com.digilocker.android/in.gov.digilocker.views.mainactivity.SplashScreenActivity"
+ },
+ "actions": [
+  {
+   "id": "list_documents",
+   "title": "Documents",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.digilocker.android.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

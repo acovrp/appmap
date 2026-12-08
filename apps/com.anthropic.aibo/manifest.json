@@ -1,0 +1,53 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.anthropic.aibo",
+  "name": "Aibo",
+  "category": "other"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "claude-question-reply"
+  ],
+  "main": "com.anthropic.aibo/com.anthropic.claude.aibo.app.AiboLauncherActivity"
+ },
+ "actions": [
+  {
+   "id": "search",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_profile",
+   "title": "Profile",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.anthropic.aibo.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

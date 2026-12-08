@@ -1,0 +1,70 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.Dominos",
+  "name": "Domino's",
+  "category": "food"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "amzn",
+   "dominos",
+   "fbconnect",
+   "jbl",
+   "jubilant",
+   "moengage"
+  ],
+  "main": "com.Dominos/.activity.alias.LauncherDefaultAlias"
+ },
+ "actions": [
+  {
+   "id": "search_restaurants",
+   "title": "Search restaurants",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_orders",
+   "title": "Orders",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_menu",
+   "title": "Menu",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.Dominos.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

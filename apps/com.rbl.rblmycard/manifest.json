@@ -1,0 +1,49 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.rbl.rblmycard",
+  "name": "RBL MyCard",
+  "category": "credit"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "mycard",
+   "mycarduat"
+  ],
+  "main": "com.rbl.rblmycard/com.rblbank.mycard.LauncherActivity"
+ },
+ "actions": [
+  {
+   "id": "card_summary",
+   "title": "Card summary",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_transactions",
+   "title": "Transactions",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.rbl.rblmycard.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

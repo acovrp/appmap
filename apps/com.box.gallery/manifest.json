@@ -1,0 +1,37 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.box.gallery",
+  "name": "Box",
+  "category": "ai"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "REPLACE_WITH_YOUR_REDIRECT_SCHEME_IN_HUGGINGFACE_APP",
+   "com.box.gallery"
+  ],
+  "main": "com.box.gallery/.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "send_prompt",
+   "title": "Send a prompt",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": false,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.box.gallery.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

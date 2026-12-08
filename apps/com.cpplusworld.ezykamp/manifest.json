@@ -1,0 +1,38 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.cpplusworld.ezykamp",
+  "name": "EzyKamp",
+  "category": "education"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "amzn",
+   "cpkamerasmart",
+   "module.entrance"
+  ],
+  "main": "com.cpplusworld.ezykamp/com.smart.ThingSplashActivity"
+ },
+ "actions": [
+  {
+   "id": "list_courses",
+   "title": "Courses",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.cpplusworld.ezykamp.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

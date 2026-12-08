@@ -1,0 +1,37 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.google.android.apps.authenticator2",
+  "name": "Google Auth",
+  "category": "security"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "grpc",
+   "otpauth"
+  ],
+  "main": "com.google.android.apps.authenticator2/.main.MainActivity"
+ },
+ "actions": [
+  {
+   "id": "list_codes",
+   "title": "List codes",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.google.android.apps.authenticator2.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

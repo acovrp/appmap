@@ -1,0 +1,56 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.microsoft.office.excel",
+  "name": "Excel",
+  "category": "productivity"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "db-sr2l6w70nfb3baf",
+   "ms-excel",
+   "office",
+   "package"
+  ],
+  "main": "com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity"
+ },
+ "actions": [
+  {
+   "id": "list_documents",
+   "title": "Documents",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "search",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.microsoft.office.excel.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

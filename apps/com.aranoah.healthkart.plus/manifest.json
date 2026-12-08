@@ -1,0 +1,58 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.aranoah.healthkart.plus",
+  "name": "HealthKart",
+  "category": "health"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "1mg",
+   "1mg-web",
+   "amzn",
+   "feature",
+   "genericidp",
+   "juspay"
+  ],
+  "main": "com.aranoah.healthkart.plus/.startup.splash.SplashActivity"
+ },
+ "actions": [
+  {
+   "id": "list_records",
+   "title": "Records",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "search_products",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.aranoah.healthkart.plus.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

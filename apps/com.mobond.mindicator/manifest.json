@@ -1,0 +1,55 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.mobond.mindicator",
+  "name": "Mindicator",
+  "category": "health"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "genericidp",
+   "mobond",
+   "recaptcha"
+  ],
+  "main": "com.mobond.mindicator/.SplashUI"
+ },
+ "actions": [
+  {
+   "id": "list_records",
+   "title": "Records",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "search_products",
+   "title": "Search",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.mobond.mindicator.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

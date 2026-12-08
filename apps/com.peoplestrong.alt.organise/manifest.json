@@ -1,0 +1,48 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.peoplestrong.alt.organise",
+  "name": "PeopleStrong",
+  "category": "work"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "app"
+  ],
+  "main": "com.peoplestrong.alt.organise/com.peoplestrong.alt.flutter_super_app.MainActivityAliasDefault"
+ },
+ "actions": [
+  {
+   "id": "list_items",
+   "title": "List",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_profile",
+   "title": "Profile",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.peoplestrong.alt.organise.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

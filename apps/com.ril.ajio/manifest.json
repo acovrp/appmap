@@ -1,0 +1,70 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.ril.ajio",
+  "name": "AJIO",
+  "category": "commerce"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "ajioapps",
+   "fb1835138933371199",
+   "fbconnect",
+   "juspay",
+   "juspayexternalapp",
+   "tagmanager.c.com.ril.ajio"
+  ],
+  "main": "com.ril.ajio/.launch.activity.SplashScreenActivity"
+ },
+ "actions": [
+  {
+   "id": "search_products",
+   "title": "Search products",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_cart",
+   "title": "Cart",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_orders",
+   "title": "Orders",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.ril.ajio.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}

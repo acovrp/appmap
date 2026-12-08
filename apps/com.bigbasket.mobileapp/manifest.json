@@ -1,0 +1,70 @@
+{
+ "manifestVersion": "1.0",
+ "status": "stub",
+ "app": {
+  "package": "com.bigbasket.mobileapp",
+  "name": "BigBasket",
+  "category": "grocery"
+ },
+ "capabilities": {
+  "tier": "intent",
+  "lane": "appmap_open",
+  "deeplinks": [
+   "amzn",
+   "bigbasket",
+   "fbconnect",
+   "juspay",
+   "juspayexternalapp",
+   "nudge-4dfacc36ea37a6bbe974673e5d72e1e5"
+  ],
+  "main": "com.bigbasket.mobileapp/.activity.SplashActivityDefault"
+ },
+ "actions": [
+  {
+   "id": "search_products",
+   "title": "Search products",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "get_cart",
+   "title": "Cart",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  },
+  {
+   "id": "list_orders",
+   "title": "Orders",
+   "status": "proposed",
+   "function": "<publisher sets>",
+   "params": {},
+   "returns": {
+    "type": "array"
+   },
+   "read_only": true,
+   "sla_ms": 800
+  }
+ ],
+ "how_to_ship": [
+  "implement actions as AppFunctions (Android 16+) or an on-device endpoint",
+  "run: python3 verify.py com.bigbasket.mobileapp.manifest.json",
+  "PASS -> listed in the index; every MCP agent can call it"
+ ]
+}
