@@ -1,0 +1,29 @@
+{
+ "package": "com.termux.boot",
+ "brand": "Boot",
+ "category": "other",
+ "tier": "ui",
+ "deeplinks": [],
+ "sources": [],
+ "status": "thin",
+ "reason": "no vocabulary (dex, 107 strings)",
+ "code_source": "dex",
+ "string_count": 107,
+ "api_actions": [],
+ "routes": [],
+ "schemes": [],
+ "api_hosts": [],
+ "labels": [
+  "CLASS",
+  "CONSTRUCTOR",
+  "Executing job ",
+  "Execution of job ",
+  "FIELD",
+  "METHOD",
+  "No files to execute at boot",
+  "PACKAGE",
+  "SourceFile",
+  "TYPE"
+ ],
+ "ms": 247
+}

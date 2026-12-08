@@ -1,0 +1,29 @@
+{
+ "package": "com.saicmotor.iov.india",
+ "brand": "MG iSMART",
+ "category": "auto",
+ "tier": "ui",
+ "deeplinks": [],
+ "sources": [
+  "code-vocabulary"
+ ],
+ "status": "thin",
+ "reason": "only 4 routes",
+ "code_source": "dex",
+ "string_count": 103,
+ "api_actions": [],
+ "routes": [
+  "/bin/linker64",
+  "/proc/self/maps",
+  "/system/bin/linker",
+  "/system/bin/linker64"
+ ],
+ "schemes": [],
+ "api_hosts": [],
+ "labels": [
+  "LLLLL",
+  "VLII",
+  "VLLL"
+ ],
+ "ms": 1309
+}

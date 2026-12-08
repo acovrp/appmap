@@ -1,0 +1,12 @@
+{
+ "package": "free.vpn.unblock.proxy.turbovpn",
+ "brand": "Turbovpn",
+ "category": "other",
+ "tier": "intent",
+ "deeplinks": [
+  "appmetrica"
+ ],
+ "sources": [],
+ "status": "thin",
+ "reason": "apk not readable"
+}

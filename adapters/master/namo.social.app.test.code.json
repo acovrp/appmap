@@ -1,0 +1,10 @@
+{
+ "package": "namo.social.app.test",
+ "brand": "Test",
+ "category": "other",
+ "tier": "ui",
+ "deeplinks": [],
+ "sources": [],
+ "status": "thin",
+ "reason": "apk not readable"
+}

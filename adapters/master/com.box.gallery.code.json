@@ -1,0 +1,13 @@
+{
+ "package": "com.box.gallery",
+ "brand": "Box",
+ "category": "ai",
+ "tier": "intent",
+ "deeplinks": [
+  "REPLACE_WITH_YOUR_REDIRECT_SCHEME_IN_HUGGINGFACE_APP",
+  "com.box.gallery"
+ ],
+ "sources": [],
+ "status": "thin",
+ "reason": "apk not readable"
+}

@@ -1,0 +1,10 @@
+{
+ "package": "com.localllm.app",
+ "brand": "Local LLM",
+ "category": "ai",
+ "tier": "ui",
+ "deeplinks": [],
+ "sources": [],
+ "status": "thin",
+ "reason": "apk not readable"
+}

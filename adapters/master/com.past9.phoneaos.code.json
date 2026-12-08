@@ -1,0 +1,13 @@
+{
+ "package": "com.past9.phoneaos",
+ "brand": "Agent",
+ "category": "ai",
+ "tier": "intent",
+ "deeplinks": [
+  "agent",
+  "wear"
+ ],
+ "sources": [],
+ "status": "thin",
+ "reason": "apk not readable"
+}
