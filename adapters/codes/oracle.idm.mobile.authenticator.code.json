@@ -1,0 +1,6 @@
+{
+ "schema": "appmap-code/1",
+ "package": "oracle.idm.mobile.authenticator",
+ "framework": "native",
+ "ms": 0
+}

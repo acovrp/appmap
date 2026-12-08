@@ -1,0 +1,6 @@
+{
+ "schema": "appmap-code/1",
+ "package": "com.tailscale.ipn",
+ "framework": "native",
+ "ms": 0
+}

@@ -1,0 +1,6 @@
+{
+ "schema": "appmap-code/1",
+ "package": "easy.sudoku.puzzle.solver.free",
+ "framework": "native",
+ "ms": 0
+}

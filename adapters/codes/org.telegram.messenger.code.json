@@ -1,0 +1,6 @@
+{
+ "schema": "appmap-code/1",
+ "package": "org.telegram.messenger",
+ "framework": "native",
+ "ms": 0
+}

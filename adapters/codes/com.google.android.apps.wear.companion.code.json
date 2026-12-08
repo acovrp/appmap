@@ -1,0 +1,6 @@
+{
+ "schema": "appmap-code/1",
+ "package": "com.google.android.apps.wear.companion",
+ "framework": "native",
+ "ms": 0
+}

@@ -1,0 +1,6 @@
+{
+ "schema": "appmap-code/1",
+ "package": "com.azure.authenticator",
+ "framework": "native",
+ "ms": 0
+}
