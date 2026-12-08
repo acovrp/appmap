@@ -1,0 +1,70 @@
+{
+  "manifestVersion": "1.0",
+  "app": {
+    "package": "com.policybazaar",
+    "name": "PolicyBazaar",
+    "category": "insurance",
+    "min_android": "16",
+    "verified_on": "2026-12-09"
+  },
+  "auth": {
+    "mode": "in-app",
+    "note": "runs inside the app process; the app's own session is used, no tokens leave the device"
+  },
+  "actions": [
+    {
+      "id": "list_my_policies",
+      "title": "List my policies",
+      "description": "Returns every policy the signed-in user holds, active and expired.",
+      "function": "expo.modules.appactions.PolicybazaarAppFunctions#listMyPolicies",
+      "params": {
+        "includeExpired": {
+          "type": "boolean",
+          "required": false,
+          "default": false
+        }
+      },
+      "returns": {
+        "type": "array",
+        "item": {
+          "policyId": "string",
+          "title": "string",
+          "insurer": "string",
+          "insuranceType": "string",
+          "coverAmountInr": "number",
+          "startDate": "string",
+          "expiryDate": "string",
+          "daysUntilExpiry": "number",
+          "isActive": "boolean"
+        }
+      },
+      "read_only": true,
+      "pii": false,
+      "sla_ms": 500
+    },
+    {
+      "id": "upcoming_renewals",
+      "title": "Upcoming renewals",
+      "description": "Policies renewing within N days.",
+      "function": "expo.modules.appactions.PolicybazaarAppFunctions#getUpcomingRenewals",
+      "params": {
+        "withinDays": {
+          "type": "integer",
+          "required": true,
+          "default": 365
+        }
+      },
+      "returns": {
+        "type": "array",
+        "item": {
+          "policyId": "string",
+          "expiryDate": "string",
+          "daysUntilExpiry": "number"
+        }
+      },
+      "read_only": true,
+      "pii": false,
+      "sla_ms": 500
+    }
+  ]
+}

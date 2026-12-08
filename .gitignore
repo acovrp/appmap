@@ -1,0 +1,5 @@
+*.token
+appmap_token
+__pycache__/
+.runtime/
+*.log

@@ -1,0 +1,2238 @@
+{
+ "generated": "2026-12-09T01:43:04",
+ "count": 182,
+ "tiers": {
+  "typed": 14,
+  "intent": 138,
+  "ui": 30
+ },
+ "apps": [
+  {
+   "package": "com.android.settings",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.apps.adm",
+   "main": "com.google.android.apps.adm/.activities.MainActivity",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call"
+  },
+  {
+   "package": "com.google.android.apps.messaging",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.apps.nexuslauncher",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.apps.photos",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.apps.pixel.support",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.apps.scone",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.apps.wellbeing",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.euicc",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.gms",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.googlequicksearchbox",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.permissioncontroller",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.google.android.settings.intelligence",
+   "main": "",
+   "schemes": [],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "system": true
+  },
+  {
+   "package": "com.policybazaar",
+   "main": "com.policybazaar/.MainActivity",
+   "schemes": [
+    "moengage",
+    "pbapp"
+   ],
+   "tier": "typed",
+   "lane": "appmap_call",
+   "hint": "moengage://"
+  },
+  {
+   "package": "app.away.travel",
+   "main": "app.away.travel/.MainActivity",
+   "schemes": [
+    "away",
+    "exp+rrnative",
+    "juspay",
+    "juspayexternalapp"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "away://"
+  },
+  {
+   "package": "cards.uni.app.credit",
+   "main": "cards.uni.app.credit/club.uni.uni_app.MainActivity",
+   "schemes": [
+    "fbconnect",
+    "uni",
+    "uniapp"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "uni://"
+  },
+  {
+   "package": "co.giva.jewellery",
+   "main": "co.giva.jewellery/.MainActivityDefault",
+   "schemes": [
+    "fbconnect",
+    "givaapp",
+    "juspay",
+    "juspayexternalapp",
+    "razorpay"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fbconnect://"
+  },
+  {
+   "package": "com.Dominos",
+   "main": "com.Dominos/.activity.alias.LauncherDefaultAlias",
+   "schemes": [
+    "amzn",
+    "dominos",
+    "fbconnect",
+    "jbl",
+    "jubilant",
+    "moengage",
+    "tagmanager.c.com.Dominos"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "dominos://"
+  },
+  {
+   "package": "com.Splitwise.SplitwiseMobile",
+   "main": "com.Splitwise.SplitwiseMobile/.views.SplitwiseSplashScreen",
+   "schemes": [
+    "plaid",
+    "splitwise"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "splitwise://"
+  },
+  {
+   "package": "com.adobe.scan.android",
+   "main": "com.adobe.scan.android/.SplashActivity",
+   "schemes": [
+    "adobescan",
+    "com.adobe.scan.android",
+    "fbconnect",
+    "readermobile"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.adobe.scan.android://"
+  },
+  {
+   "package": "com.agoda.mobile.consumer",
+   "main": "com.agoda.mobile.consumer/.screens.splash.alias.IconEventAppLauncherActivityAlias",
+   "schemes": [
+    "agoda",
+    "agoda-callback",
+    "alipaysdk",
+    "com.agoda.mobile.consumer.braintree",
+    "com.agoda.mobile.consumer.braintree.deeplinkhandler",
+    "fbconnect",
+    "jdpauth",
+    "kakao385d124ba8e30949f76987739fdef2a3",
+    "lineauth"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "agoda://"
+  },
+  {
+   "package": "com.ai.venice",
+   "main": "com.ai.venice/.MainActivity",
+   "schemes": [
+    "exp+venice-ai",
+    "link-popup",
+    "stripe",
+    "stripe-auth",
+    "stripe-connect",
+    "stripesdk",
+    "veniceai"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "stripe://"
+  },
+  {
+   "package": "com.airbnb.android",
+   "main": "com.airbnb.android/.feat.splashscreen.SplashScreenActivity",
+   "schemes": [
+    "airbnb",
+    "com.airbnb.android",
+    "com.airbnb.android.braintree",
+    "com.airbnb.android.braintree.checkout.add.paypal",
+    "com.airbnb.android.braintree.paymentoptions",
+    "com.airbnb.android.development",
+    "kakao07707f78ea0abbe9508840ffd060d407",
+    "kakao3361d41a8032afaf5c2f9a7748a517ea",
+    "kakao76b226471ff21607be078883fe37bbf3",
+    "kakao8b2e53206a5f2f8f2866cdd72f3d0f6b"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "airbnb://"
+  },
+  {
+   "package": "com.amazon.avod.thirdpartyclient",
+   "main": "com.amazon.avod.thirdpartyclient/.LauncherActivity",
+   "schemes": [
+    "aiv",
+    "com.amazon.avod.thirdparty",
+    "com.amazon.avod.thirdpartyclient",
+    "intent"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.amazon.avod.thirdparty://"
+  },
+  {
+   "package": "com.amazon.mp3",
+   "main": "com.amazon.mp3/.client.activity.LauncherActivity",
+   "schemes": [
+    "amzn",
+    "amznmp3",
+    "com.amazon.mobile.identity.verification",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.anthropic.aibo",
+   "main": "com.anthropic.aibo/com.anthropic.claude.aibo.app.AiboLauncherActivity",
+   "schemes": [
+    "claude-question-reply"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "claude-question-reply://"
+  },
+  {
+   "package": "com.anthropic.claude",
+   "main": "com.anthropic.claude/.mainactivity.MainActivity",
+   "schemes": [
+    "claude",
+    "claude-hub-permission",
+    "claude-question-reply",
+    "plaid",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "claude://"
+  },
+  {
+   "package": "com.app.nobrokerhood",
+   "main": "com.app.nobrokerhood/.features.dynamicicon.launcher.DefaultIconAlias",
+   "schemes": [
+    "com.app.nobrokerhood",
+    "genericidp",
+    "nobrokerhood",
+    "razorpay",
+    "recaptcha",
+    "tagmanager.c.com.app.nobrokerhood"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.app.nobrokerhood://"
+  },
+  {
+   "package": "com.application.zomato",
+   "main": "com.application.zomato/.gold",
+   "schemes": [
+    "amzn",
+    "com.application.zomato",
+    "fbconnect",
+    "geo",
+    "zomato"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.application.zomato://"
+  },
+  {
+   "package": "com.application.zomato.district",
+   "main": "com.application.zomato.district/com.application.zomato.gooutandroid.MainActivity",
+   "schemes": [
+    "amzn",
+    "district",
+    "edition",
+    "fb881270617206487",
+    "fbconnect"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "district://"
+  },
+  {
+   "package": "com.aranoah.healthkart.plus",
+   "main": "com.aranoah.healthkart.plus/.startup.splash.SplashActivity",
+   "schemes": [
+    "1mg",
+    "1mg-web",
+    "amzn",
+    "feature",
+    "genericidp",
+    "juspay",
+    "onemg",
+    "onemg-app",
+    "onemg-fit",
+    "onemg-web"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.azure.authenticator",
+   "main": "com.azure.authenticator/.ui.LaunchActivity",
+   "schemes": [
+    "authapp",
+    "microsoft-authenticator",
+    "ms-msa",
+    "msauth",
+    "mspasskey",
+    "openid",
+    "openid-vc",
+    "otpauth",
+    "samsung-otpauth",
+    "vcclient"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "authapp://"
+  },
+  {
+   "package": "com.bets.airindia.ui",
+   "main": "com.bets.airindia.ui/.ui.MainActivity",
+   "schemes": [
+    "airindia",
+    "juspay",
+    "juspayexternalapp",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "airindia://"
+  },
+  {
+   "package": "com.bgfa",
+   "main": "com.bgfa/.MainActivity",
+   "schemes": [
+    "bgfaapp",
+    "fbconnect",
+    "razorpay"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "bgfaapp://"
+  },
+  {
+   "package": "com.bhfl",
+   "main": "com.bhfl/.MainActivity",
+   "schemes": [
+    "bajajfinsmt",
+    "genericidp",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "bajajfinsmt://"
+  },
+  {
+   "package": "com.bigbasket.mobileapp",
+   "main": "com.bigbasket.mobileapp/.activity.SplashActivityDefault",
+   "schemes": [
+    "amzn",
+    "bigbasket",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp",
+    "nudge-4dfacc36ea37a6bbe974673e5d72e1e5"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "bigbasket://"
+  },
+  {
+   "package": "com.binance.dev",
+   "main": "com.binance.dev/com.eaas.launcher.activities.main.MainActivity",
+   "schemes": [
+    "binance",
+    "bnc",
+    "tc",
+    "wc"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "binance://"
+  },
+  {
+   "package": "com.blinkit.bistro",
+   "main": "com.blinkit.bistro/.DEFAULT",
+   "schemes": [
+    "amzn",
+    "bistro"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "bistro://"
+  },
+  {
+   "package": "com.box.gallery",
+   "main": "com.box.gallery/.MainActivity",
+   "schemes": [
+    "REPLACE_WITH_YOUR_REDIRECT_SCHEME_IN_HUGGINGFACE_APP",
+    "com.box.gallery"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.box.gallery://"
+  },
+  {
+   "package": "com.bt.bms",
+   "main": "com.bt.bms/com.movie.bms.splashscreen.SplashScreenActivity",
+   "schemes": [
+    "amzn",
+    "bms",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "bms://"
+  },
+  {
+   "package": "com.caratlane.android",
+   "main": "com.caratlane.android/.activity.SplashActivityDefault",
+   "schemes": [
+    "caratlane",
+    "fb161960993849865",
+    "fbconnect",
+    "genericidp",
+    "juspay",
+    "moengage",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "caratlane://"
+  },
+  {
+   "package": "com.cleartrip.android",
+   "main": "com.cleartrip.android/.common.activities.DefaultIconAlias",
+   "schemes": [
+    "cleartrip",
+    "juspay"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "cleartrip://"
+  },
+  {
+   "package": "com.cpplusworld.ezykamp",
+   "main": "com.cpplusworld.ezykamp/com.smart.ThingSplashActivity",
+   "schemes": [
+    "amzn",
+    "cpkamerasmart",
+    "module.entrance"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.creditcard.onecard",
+   "main": "com.creditcard.onecard/.MainActivity",
+   "schemes": [
+    "genericidp",
+    "juspay",
+    "juspayexternalapp",
+    "onecard",
+    "recaptcha",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "onecard://"
+  },
+  {
+   "package": "com.csam.icici.bank.imobile",
+   "main": "com.csam.icici.bank.imobile/com.icici.v3.activation.presentation.welcome.activity.WelcomeActivity",
+   "schemes": [
+    "genericidp",
+    "nb",
+    "recaptcha",
+    "rib",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "genericidp://"
+  },
+  {
+   "package": "com.deepseek.chat",
+   "main": "com.deepseek.chat/.MainActivity",
+   "schemes": [
+    "com.deepseek.chat",
+    "dpsk"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.deepseek.chat://"
+  },
+  {
+   "package": "com.deepstash",
+   "main": "com.deepstash/.MainActivity",
+   "schemes": [
+    "deepstash",
+    "exp+deepstash",
+    "fb333755143927544",
+    "fbconnect",
+    "link-popup",
+    "stripe",
+    "stripe-auth",
+    "stripe-connect",
+    "stripesdk"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "deepstash://"
+  },
+  {
+   "package": "com.delphicoder.flud",
+   "main": "com.delphicoder.flud/.MainActivity",
+   "schemes": [
+    "magnet"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "magnet://"
+  },
+  {
+   "package": "com.digilocker.android",
+   "main": "com.digilocker.android/in.gov.digilocker.views.mainactivity.SplashScreenActivity",
+   "schemes": [
+    "genericidp",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "genericidp://"
+  },
+  {
+   "package": "com.done.faasos",
+   "main": "com.done.faasos/.default_theme",
+   "schemes": [
+    "amzn",
+    "eatsure",
+    "juspay",
+    "juspayexternalapp",
+    "mailto",
+    "moengage",
+    "plotline-a1048",
+    "rebel"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.dreamplug.androidapp",
+   "main": "com.dreamplug.androidapp/.CredFlutterActivity",
+   "schemes": [
+    "cred",
+    "credaccess",
+    "credpay",
+    "genericidp",
+    "juspay",
+    "recaptcha",
+    "upi",
+    "upimeta"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "cred://"
+  },
+  {
+   "package": "com.easemytrip.android",
+   "main": "com.easemytrip.android/.SplashDefault",
+   "schemes": [
+    "beckn",
+    "easemytrip",
+    "fbconnect",
+    "genericidp",
+    "moengage",
+    "razorpay",
+    "recaptcha",
+    "tagmanager.c.com.easemytrip.android"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "easemytrip://"
+  },
+  {
+   "package": "com.facebook.adsmanager",
+   "main": "com.facebook.adsmanager/.AdsManagerLoginActivity",
+   "schemes": [
+    "fb-ama",
+    "mwassobloks-reauth"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fb-ama://"
+  },
+  {
+   "package": "com.facebook.katana",
+   "main": "com.facebook.katana/.LoginActivity",
+   "schemes": [
+    "dialtone",
+    "facebook",
+    "fb",
+    "fbapp",
+    "fbbpf",
+    "fbbpfi",
+    "fbbps",
+    "fbbpth",
+    "fbinternal",
+    "fblogin"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "facebook://"
+  },
+  {
+   "package": "com.facebook.orca",
+   "main": "com.facebook.orca/.auth.StartScreenActivity",
+   "schemes": [
+    "fb-messenger",
+    "fb-messenger-family",
+    "fb-messenger-sametask",
+    "fb-messenger-secure"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fb-messenger://"
+  },
+  {
+   "package": "com.facebook.pages.app",
+   "main": "com.facebook.pages.app/.auth.PagesManagerLoginActivity",
+   "schemes": [
+    "fb-biz",
+    "fb-pma",
+    "mwassobloks-reauth",
+    "package"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "package://"
+  },
+  {
+   "package": "com.facebook.stella",
+   "main": "com.facebook.stella/com.facebook.wearable.companion.silverstone.main.view.SilverstoneMainActivity",
+   "schemes": [
+    "fb",
+    "fb-viewapp",
+    "meta-ai",
+    "mwa",
+    "stella",
+    "stellaapp"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "stella://"
+  },
+  {
+   "package": "com.fitbit.FitbitMobile",
+   "main": "com.fitbit.FitbitMobile/com.fitbit.HealthBrandedAlias",
+   "schemes": [
+    "amzn",
+    "fitbit",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fitbit://"
+  },
+  {
+   "package": "com.flipkart.android",
+   "main": "com.flipkart.android/.SplashActivity",
+   "schemes": [
+    "flipkart",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "flipkart://"
+  },
+  {
+   "package": "com.flipkart.seller",
+   "main": "com.flipkart.seller/.MainActivityDefault",
+   "schemes": [
+    "fksellerapp",
+    "moengage"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fksellerapp://"
+  },
+  {
+   "package": "com.furlenco.android",
+   "main": "com.furlenco.android/.DefaultIconAlias",
+   "schemes": [
+    "furlenco",
+    "juspay",
+    "moengage",
+    "razorpay",
+    "singular"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "furlenco://"
+  },
+  {
+   "package": "com.github.android",
+   "main": "com.github.android/.main.MainActivity",
+   "schemes": [
+    "github"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "github://"
+  },
+  {
+   "package": "com.goibibo",
+   "main": "com.goibibo/.common.HomeActivity",
+   "schemes": [
+    "amzn",
+    "fb122023101161980",
+    "fbconnect",
+    "genericidp",
+    "go-mmt",
+    "gobranch",
+    "goibibo",
+    "juspay",
+    "juspayexternalapp",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "goibibo://"
+  },
+  {
+   "package": "com.google.android.apps.authenticator2",
+   "main": "com.google.android.apps.authenticator2/.main.MainActivity",
+   "schemes": [
+    "grpc",
+    "otpauth"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "grpc://"
+  },
+  {
+   "package": "com.google.android.apps.chromecast.app",
+   "main": "com.google.android.apps.chromecast.app/.DiscoveryActivity",
+   "schemes": [
+    "comgooglecast",
+    "googlehome",
+    "package"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "comgooglecast://"
+  },
+  {
+   "package": "com.google.android.apps.labs.language.tailwind",
+   "main": "com.google.android.apps.labs.language.tailwind/.MainActivityDev",
+   "schemes": [
+    "google.notebooklm"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "google.notebooklm://"
+  },
+  {
+   "package": "com.google.android.apps.magazines",
+   "main": "com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity",
+   "schemes": [
+    "currents",
+    "magazines",
+    "newsstand"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "magazines://"
+  },
+  {
+   "package": "com.google.android.apps.nbu.paisa.user",
+   "main": "com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity",
+   "schemes": [
+    "bbps",
+    "bharatconnect",
+    "gpay",
+    "tez",
+    "upi",
+    "upiGlobal",
+    "upiglobal",
+    "upimeta"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "bbps://"
+  },
+  {
+   "package": "com.google.android.apps.translate",
+   "main": "com.google.android.apps.translate/.TranslateActivity",
+   "schemes": [
+    "googletranslate"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "googletranslate://"
+  },
+  {
+   "package": "com.google.android.apps.walletnfcrel",
+   "main": "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity",
+   "schemes": [
+    "package",
+    "pix"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "package://"
+  },
+  {
+   "package": "com.google.android.apps.wear.companion",
+   "main": "com.google.android.apps.wear.companion/.core.application.RootActivity",
+   "schemes": [
+    "com.google.android.wear.companion",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "wear://"
+  },
+  {
+   "package": "com.google.android.contactkeys",
+   "main": "",
+   "schemes": [
+    "CONTACTKEYS",
+    "contactkeys"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "CONTACTKEYS://"
+  },
+  {
+   "package": "com.google.android.keep",
+   "main": "com.google.android.keep/.activities.BrowseActivity",
+   "schemes": [
+    "android-app",
+    "grpc",
+    "messaging-extension",
+    "messaging-extension-install-complete"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "grpc://"
+  },
+  {
+   "package": "com.google.android.safetycore",
+   "main": "",
+   "schemes": [
+    "app"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "app://"
+  },
+  {
+   "package": "com.grofers.customerapp",
+   "main": "com.grofers.customerapp/.DEFAULT",
+   "schemes": [
+    "amzn",
+    "blinkit",
+    "grofers"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "grofers://"
+  },
+  {
+   "package": "com.il.mcdelivery",
+   "main": "com.il.mcdelivery/.MainActivity",
+   "schemes": [
+    "amzn",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.instagram.android",
+   "main": "com.instagram.android/.activity.MainTabActivity.ricky",
+   "schemes": [
+    "fbconnect",
+    "ig",
+    "instagram",
+    "sfilvavs",
+    "xapplva"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "instagram://"
+  },
+  {
+   "package": "com.jio.home",
+   "main": "com.jio.home/.cleanarchitecture.common.screen.JioHomeLaunchActivity",
+   "schemes": [
+    "https://jiohomeliving.page.link"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "https://jiohomeliving.page.link://"
+  },
+  {
+   "package": "com.jio.myjio",
+   "main": "com.jio.myjio/.dashboard.activities.SplashActivity",
+   "schemes": [
+    "apply",
+    "fbconnect",
+    "jio",
+    "jiomart",
+    "jiosaavnsdk",
+    "mms",
+    "mmsto",
+    "myjioupi",
+    "package",
+    "sms"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "jio://"
+  },
+  {
+   "package": "com.kotak.bank.mobile",
+   "main": "com.kotak.bank.mobile/.MainActivityKotak",
+   "schemes": [
+    "MB2",
+    "kotakapp",
+    "quicklinks",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "kotakapp://"
+  },
+  {
+   "package": "com.lenskart.app",
+   "main": "com.lenskart.app/.main.ui.InIconActivityAlias",
+   "schemes": [
+    "adyen3ds2",
+    "adyencheckout",
+    "amzn",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp",
+    "lenskart",
+    "lineauth",
+    "primer",
+    "tagmanager.c.com.lenskart.app"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "lenskart://"
+  },
+  {
+   "package": "com.linkedin.android",
+   "main": "com.linkedin.android/.authenticator.LaunchActivityDefault",
+   "schemes": [
+    "fbconnect",
+    "linkedin"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "linkedin://"
+  },
+  {
+   "package": "com.makemytrip",
+   "main": "com.makemytrip/com.mmt.travel.app.home.ui.SplashActivityPrimary",
+   "schemes": [
+    "amzn",
+    "fb1216011665646850",
+    "fbconnect",
+    "genericidp",
+    "go-mmt",
+    "juspay",
+    "juspayexternalapp",
+    "mmyt",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.marriott.mrt",
+   "main": "com.marriott.mrt/.v10.features.common.splash_screen.SplashScreenActivity",
+   "schemes": [
+    "marriott",
+    "seosnetworkreader"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "marriott://"
+  },
+  {
+   "package": "com.microsoft.office.excel",
+   "main": "com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity",
+   "schemes": [
+    "db-sr2l6w70nfb3baf",
+    "ms-excel",
+    "office",
+    "package"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "office://"
+  },
+  {
+   "package": "com.microsoft.office.outlook",
+   "main": "com.microsoft.office.outlook/.MainActivity",
+   "schemes": [
+    "mailto",
+    "ms-outlook",
+    "mscal",
+    "outlook-auth-mos",
+    "outlook-oauth",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "mailto://"
+  },
+  {
+   "package": "com.microsoft.teams",
+   "main": "com.microsoft.teams/com.microsoft.skype.teams.Launcher",
+   "schemes": [
+    "msauth",
+    "msteams",
+    "msteams-fl",
+    "tel"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "msauth://"
+  },
+  {
+   "package": "com.mobikwik_new",
+   "main": "com.mobikwik_new/.MobikwikMain",
+   "schemes": [
+    "mobikwik",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "mobikwik://"
+  },
+  {
+   "package": "com.mobond.mindicator",
+   "main": "com.mobond.mindicator/.SplashUI",
+   "schemes": [
+    "genericidp",
+    "mobond",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "mobond://"
+  },
+  {
+   "package": "com.moonshot.kimichat",
+   "main": "com.moonshot.kimichat/.MainActivity",
+   "schemes": [
+    "kimi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "kimi://"
+  },
+  {
+   "package": "com.myairtelapp",
+   "main": "com.myairtelapp/.home.views.activities.SplashScreenActivityAlias",
+   "schemes": [
+    "amzn",
+    "bbps",
+    "juspay",
+    "moengage",
+    "myairtel",
+    "tagmanager.c.com.myairtelapp",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "myairtel://"
+  },
+  {
+   "package": "com.myntra.android",
+   "main": "com.myntra.android/.activities.react.ReactActivity.EORS_PRIMARY",
+   "schemes": [
+    "juspay",
+    "juspayexternalapp",
+    "myntra"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "myntra://"
+  },
+  {
+   "package": "com.netflix.mediaclient",
+   "main": "com.netflix.mediaclient/.ui.launch.UIWebViewActivity",
+   "schemes": [
+    "nflx"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "nflx://"
+  },
+  {
+   "package": "com.nhai.rajmargyatra",
+   "main": "com.nhai.rajmargyatra/.SplashScreenActivity",
+   "schemes": [
+    "fb445733027733821",
+    "fbconnect",
+    "genericidp",
+    "razorpay",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fbconnect://"
+  },
+  {
+   "package": "com.nobroker.app",
+   "main": "com.nobroker.app/.activities.DefaultLauncher",
+   "schemes": [
+    "com.nobroker.app",
+    "fbconnect",
+    "genericidp",
+    "io.rzp",
+    "moengage",
+    "nobroker",
+    "package",
+    "recaptcha",
+    "tagmanager.c.com.nobroker.app"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.nobroker.app://"
+  },
+  {
+   "package": "com.ojassoft.astrosage",
+   "main": "com.ojassoft.astrosage/.ui.act.ActAppSplash",
+   "schemes": [
+    "astrosagekundli",
+    "fb213654749671068",
+    "fbconnect",
+    "genericidp",
+    "link-popup",
+    "razorpay",
+    "recaptcha",
+    "stripe",
+    "stripe-auth",
+    "stripesdk"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fbconnect://"
+  },
+  {
+   "package": "com.olacabs.customer",
+   "main": "com.olacabs.customer/.ui.NewSplashActivity",
+   "schemes": [
+    "Olacabs",
+    "amzn",
+    "fbconnect",
+    "geo",
+    "juspay",
+    "juspayexternalapp",
+    "olacabs"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "Olacabs://"
+  },
+  {
+   "package": "com.olx.southasia",
+   "main": "com.olx.southasia/com.olxgroup.panamera.app.users.onboarding.activities.SplashActivity",
+   "schemes": [
+    "olxappin",
+    "olxplutusin"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "olxappin://"
+  },
+  {
+   "package": "com.openai.chatgpt",
+   "main": "com.openai.chatgpt/.MainActivity",
+   "schemes": [
+    "chatgpt",
+    "com.openai.chat",
+    "com.openai.chatgpt",
+    "link-popup",
+    "plaid",
+    "stripe",
+    "stripesdk"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "chatgpt://"
+  },
+  {
+   "package": "com.ownly.customer",
+   "main": "com.ownly.customer/.MainActivityDefaultIcon",
+   "schemes": [
+    "amzn",
+    "juspay",
+    "juspayexternalapp",
+    "ownlyapp"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.paisabazaar",
+   "main": "com.paisabazaar/.MainActivityDefault",
+   "schemes": [
+    "app",
+    "moengage",
+    "paisabazaar"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "paisabazaar://"
+  },
+  {
+   "package": "com.palmonas",
+   "main": "com.palmonas/.MainActivity",
+   "schemes": [
+    "palmonas",
+    "we-inspector",
+    "we-inspector.com.palmonas",
+    "webengage-inspector"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "palmonas://"
+  },
+  {
+   "package": "com.past9.phoneaos",
+   "main": "com.past9.phoneaos/.Icon_pebble_ocean",
+   "schemes": [
+    "agent",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "agent://"
+  },
+  {
+   "package": "com.peoplestrong.alt.organise",
+   "main": "com.peoplestrong.alt.organise/com.peoplestrong.alt.flutter_super_app.MainActivityAliasDefault",
+   "schemes": [
+    "app"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "app://"
+  },
+  {
+   "package": "com.phonegap.rxpal",
+   "main": "com.phonegap.rxpal/com.pharmeasy.ui.activities.SplashActivity",
+   "schemes": [
+    "amzn",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp",
+    "pharmeasy-singular",
+    "push.pharmeasy.clevertap"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.phonepe.app",
+   "main": "com.phonepe.app/.launch.core.main.ui.MainActivity",
+   "schemes": [
+    "bbps",
+    "bharatconnect",
+    "juspay",
+    "phonepe",
+    "ppe",
+    "upi",
+    "upiGlobal",
+    "upiglobal",
+    "upimeta"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "phonepe://"
+  },
+  {
+   "package": "com.pika.superwallpaper",
+   "main": "com.pika.superwallpaper/.ui.splash.activity.SplashActivity",
+   "schemes": [
+    "fbconnect",
+    "superwallpaper",
+    "superwallpapergc",
+    "superwallpapermc",
+    "superwallpapersc"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "superwallpaper://"
+  },
+  {
+   "package": "com.rapido.passenger",
+   "main": "com.rapido.passenger/.CloneDefaultAlias",
+   "schemes": [
+    "amzn",
+    "genericidp",
+    "geo",
+    "juspay",
+    "juspayexternalapp",
+    "rapido",
+    "rapidodev",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "rapido://"
+  },
+  {
+   "package": "com.rbl.rblmycard",
+   "main": "com.rbl.rblmycard/com.rblbank.mycard.LauncherActivity",
+   "schemes": [
+    "mycard",
+    "mycarduat"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "mycard://"
+  },
+  {
+   "package": "com.rblbank.mobank",
+   "main": "com.rblbank.mobank/.RegularAlias",
+   "schemes": [
+    "bbps",
+    "mybank",
+    "mybankuat",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "bbps://"
+  },
+  {
+   "package": "com.reddit.frontpage",
+   "main": "com.reddit.frontpage/launcher.default",
+   "schemes": [
+    "reddit"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "reddit://"
+  },
+  {
+   "package": "com.rewardstyle.liketoknowit",
+   "main": "com.rewardstyle.liketoknowit/.SplashActivity",
+   "schemes": [
+    "auth0ltk",
+    "com.rewardstyle.liketoknowit",
+    "com.rewardstyle.ltk",
+    "genericidp",
+    "ltk",
+    "ltk-alternate.app.link",
+    "ltk-alternate.test-app.link",
+    "ltk.app.link",
+    "ltk.test-app.link",
+    "ltkdirect"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.rewardstyle.liketoknowit://"
+  },
+  {
+   "package": "com.ril.ajio",
+   "main": "com.ril.ajio/.launch.activity.SplashScreenActivity",
+   "schemes": [
+    "ajioapps",
+    "fb1835138933371199",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp",
+    "tagmanager.c.com.ril.ajio"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "ajioapps://"
+  },
+  {
+   "package": "com.savesage.club",
+   "main": "com.savesage.club/.composableScreens.SplashScreen",
+   "schemes": [
+    "com.savesage.club",
+    "fbconnect",
+    "savesage",
+    "savesageapp",
+    "savesagepx"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.savesage.club://"
+  },
+  {
+   "package": "com.spotify.music",
+   "main": "com.spotify.music/.MainActivity",
+   "schemes": [
+    "fbconnect",
+    "spotify",
+    "spotify-aa",
+    "spotify-auth-music",
+    "spotify-checkout",
+    "spotify-parental-consent",
+    "spotifyaccountlinking",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "spotify://"
+  },
+  {
+   "package": "com.tailscale.ipn",
+   "main": "com.tailscale.ipn/.MainActivity",
+   "schemes": [
+    "tailscale"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "tailscale://"
+  },
+  {
+   "package": "com.tatadigital.tcp",
+   "main": "com.tatadigital.tcp/.MainActivity",
+   "schemes": [
+    "tcp",
+    "tcpbranch",
+    "tcpscheme",
+    "tnupi",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "tcp://"
+  },
+  {
+   "package": "com.theporter.android.customerapp",
+   "main": "com.theporter.android.customerapp/.RootActivity",
+   "schemes": [
+    "apxor",
+    "com.theporter.android.customerapp.apxor",
+    "fbconnect",
+    "genericidp",
+    "geo",
+    "juspay",
+    "moengage",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "apxor://"
+  },
+  {
+   "package": "com.tplink.tether",
+   "main": "com.tplink.tether/.WelcomeActivity",
+   "schemes": [
+    "tplink",
+    "tplinktether"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "tplink://"
+  },
+  {
+   "package": "com.truecaller",
+   "main": "com.truecaller/.ui.TruecallerInit",
+   "schemes": [
+    "link-popup",
+    "mms",
+    "mmsto",
+    "razorpay",
+    "sms",
+    "smsto",
+    "stripe",
+    "stripesdk",
+    "tel",
+    "truecaller"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "truecaller://"
+  },
+  {
+   "package": "com.tul.tatacliq",
+   "main": "com.tul.tatacliq/.activities.SplashActivity",
+   "schemes": [
+    "amzn",
+    "com.tata.tatacliq",
+    "comtatacliq",
+    "comtultatacliq",
+    "comtultatacliqaf",
+    "fb484004418446735",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp",
+    "moengage"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "amzn://"
+  },
+  {
+   "package": "com.ubercab",
+   "main": "com.ubercab/.presidio.app.core.root.RootActivity",
+   "schemes": [
+    "adyen3ds2",
+    "braintree-paypal-connect-fallback.com.ubercab",
+    "braintree-paypal-connect.com.ubercab",
+    "braintree-venmo-connect.com.ubercab",
+    "com.ubercab",
+    "com.ubercab.payment.provider.callback",
+    "com.ubercab.uberpay",
+    "fb277064115737714",
+    "geo",
+    "google.navigation"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "com.ubercab://"
+  },
+  {
+   "package": "com.urbanclap.urbanclap",
+   "main": "com.urbanclap.urbanclap/.core.app_icon.NormalUser",
+   "schemes": [
+    "amzn",
+    "fb1566066270342195",
+    "fbconnect",
+    "juspay",
+    "juspayexternalapp",
+    "urbanclap",
+    "urbanclapshare",
+    "urbancompany"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "urbanclap://"
+  },
+  {
+   "package": "com.vedapath.app",
+   "main": "com.vedapath.app/.DefaultActivity",
+   "schemes": [
+    "genericidp",
+    "razorpay",
+    "recaptcha",
+    "vedapath"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "vedapath://"
+  },
+  {
+   "package": "com.vistana.app.marriott",
+   "main": "com.vistana.app.marriott/com.vistana.app.modules.intro.view.SplashActivity",
+   "schemes": [
+    "cs-com.vistana.app.marriott",
+    "mvcapp"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "mvcapp://"
+  },
+  {
+   "package": "com.wedmegood.planner",
+   "main": "com.wedmegood.planner/.appstart.splash.SplashActivity",
+   "schemes": [
+    "fbconnect",
+    "genericidp",
+    "httpsharable",
+    "razorpay",
+    "recaptcha",
+    "sharesample",
+    "wedmegood",
+    "wmg"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "wedmegood://"
+  },
+  {
+   "package": "com.whatsapp",
+   "main": "com.whatsapp/.Main",
+   "schemes": [
+    "sms",
+    "smsto",
+    "upi",
+    "whatsapp",
+    "whatsapp-consumer",
+    "whatsapp-sheet",
+    "whatsapp-smb"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "whatsapp://"
+  },
+  {
+   "package": "com.wispr.flowapp",
+   "main": "com.wispr.flowapp/.activity.MainActivity",
+   "schemes": [
+    "flow-app",
+    "wispr-flow"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "flow-app://"
+  },
+  {
+   "package": "com.zeptoconsumerapp",
+   "main": "com.zeptoconsumerapp/.MainActivity",
+   "schemes": [
+    "BL7SLBELGJFMQGVLXHRH",
+    "amzn",
+    "juspay",
+    "juspayexternalapp",
+    "zepto"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "zepto://"
+  },
+  {
+   "package": "com.zerodha.kite3",
+   "main": "com.zerodha.kite3/.MainActivity",
+   "schemes": [
+    "kite"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "kite://"
+  },
+  {
+   "package": "com.zomunk.application",
+   "main": "com.zomunk.application/.MainActivity",
+   "schemes": [
+    "exp+zomunk",
+    "fb2129313997243586",
+    "fbconnect",
+    "link-popup",
+    "stripe",
+    "stripe-auth",
+    "stripe-connect",
+    "stripesdk",
+    "zomunk"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "zomunk://"
+  },
+  {
+   "package": "easy.sudoku.puzzle.solver.free",
+   "main": "easy.sudoku.puzzle.solver.free/com.meevii.ui.activity.SplashActivity",
+   "schemes": [
+    "appmetrica",
+    "fb1293933730743419",
+    "fbconnect",
+    "genericidp",
+    "oakeversudoku",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "appmetrica://"
+  },
+  {
+   "package": "free.vpn.unblock.proxy.turbovpn",
+   "main": "free.vpn.unblock.proxy.turbovpn/.activity.StartupActivity",
+   "schemes": [
+    "appmetrica"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "appmetrica://"
+  },
+  {
+   "package": "in.amazon.mShop.android.shopping",
+   "main": "in.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity",
+   "schemes": [
+    "amazonpay",
+    "apay_deep_intent",
+    "apay_wallet_intent",
+    "bwa_intent",
+    "com.amazon.mobile.identity.verification",
+    "com.amazon.mobile.shopping",
+    "com.amazon.mobile.shopping.thirdpartynavigation",
+    "com.amazon.mobile.shopping.web",
+    "com.amazon.shortcut.open",
+    "in.amazon.mShop.android.shopping"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "in.amazon.mShop.android.shopping://"
+  },
+  {
+   "package": "in.burgerking.android",
+   "main": "in.burgerking.android/.MainActivity",
+   "schemes": [
+    "amzn",
+    "burgerking",
+    "fb123456789012345",
+    "fbconnect",
+    "genericidp",
+    "juspay",
+    "juspayexternalapp",
+    "moengage",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "burgerking://"
+  },
+  {
+   "package": "in.gov.uidai.mAadhaarPlus",
+   "main": "in.gov.uidai.mAadhaarPlus/.MainActivity",
+   "schemes": [
+    "genericidp",
+    "maadhaar",
+    "recaptcha"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "maadhaar://"
+  },
+  {
+   "package": "in.org.npci.upiapp",
+   "main": "in.org.npci.upiapp/.HomeActivity",
+   "schemes": [
+    "bbps",
+    "bhim",
+    "moengage",
+    "upi",
+    "upiGlobal",
+    "upiglobal",
+    "upimeta"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "upi://"
+  },
+  {
+   "package": "in.startv.hotstar",
+   "main": "in.startv.hotstar/com.hotstar.MainActivity",
+   "schemes": [
+    "hotstar",
+    "razorpay"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "hotstar://"
+  },
+  {
+   "package": "in.swiggy.android",
+   "main": "in.swiggy.android/.HomeIcon",
+   "schemes": [
+    "amzn",
+    "juspay",
+    "juspayexternalapp",
+    "moengage",
+    "swiggy",
+    "swiggydiners",
+    "swiggygeneric",
+    "swiggyirctc"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "swiggy://"
+  },
+  {
+   "package": "in.upstox.app",
+   "main": "in.upstox.app/in.upstox.pro.beta.app.UpstoxMainActivity",
+   "schemes": [
+    "moengage",
+    "plotline-a1048",
+    "upstox",
+    "upstoxpay"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "upstox://"
+  },
+  {
+   "package": "in.zeta.android",
+   "main": "in.zeta.android/in.apollo.android.ui.activity.SplashScreenActivity",
+   "schemes": [
+    "genericidp",
+    "recaptcha",
+    "zeta"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "zeta://"
+  },
+  {
+   "package": "naukriApp.appModules.login",
+   "main": "naukriApp.appModules.login/com.naukri.splash.SplashActivity",
+   "schemes": [
+    "diversityhttps",
+    "fbconnect",
+    "naukri-widgets",
+    "naukri-widgets://promojob.com?code=assessmentBtmSheet",
+    "naukri-widgets://promojob.com?code=promoBtmSheet",
+    "naukri-widgets://widgetcommunity.com?code=CHATBOT_SHEET",
+    "naukri-widgets://widgetcommunity.com?code=RESUMEUPDATE",
+    "naukri-widgets://widgetcommunity.com?code=WDGT_COMM_SHEET",
+    "naukrijd",
+    "naukrimnjdashboard"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "diversityhttps://"
+  },
+  {
+   "package": "net.skyscanner.android.main",
+   "main": "net.skyscanner.android.main/net.skyscanner.shell.ui.activity.SplashActivity",
+   "schemes": [
+    "skyscanner"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "skyscanner://"
+  },
+  {
+   "package": "oracle.idm.mobile.authenticator",
+   "main": "oracle.idm.mobile.authenticator/.ui.SplashActivity",
+   "schemes": [
+    "oma",
+    "oracleauthenticator",
+    "oraclemobileauthenticator",
+    "otpauth"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "oma://"
+  },
+  {
+   "package": "org.altruist.BajajExperia",
+   "main": "org.altruist.BajajExperia/com.bfl.superapp.onboarding.revamp.activity.DefaultTheme",
+   "schemes": [
+    "BajajServiceAppUAT",
+    "app",
+    "bajajpayupi",
+    "bajajsuperapp",
+    "fbconnect",
+    "intent",
+    "org.altruist.bajajexperia",
+    "upi"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "org.altruist.bajajexperia://"
+  },
+  {
+   "package": "org.cris.aikyam",
+   "main": "org.cris.aikyam/com.example.aikyam.MainActivity",
+   "schemes": [
+    "fot",
+    "swiggy",
+    "zomato"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fot://"
+  },
+  {
+   "package": "org.digiyatra.org",
+   "main": "org.digiyatra.org/.MainActivity",
+   "schemes": [
+    "dyprod"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "dyprod://"
+  },
+  {
+   "package": "org.mozilla.firefox",
+   "main": "org.mozilla.firefox/.App",
+   "schemes": [
+    "fenix"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fenix://"
+  },
+  {
+   "package": "org.telegram.messenger",
+   "main": "org.telegram.messenger/.DefaultIcon",
+   "schemes": [
+    "tc",
+    "tg",
+    "tgb",
+    "ton",
+    "tonsite",
+    "wear"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "tc://"
+  },
+  {
+   "package": "org.torproject.torbrowser",
+   "main": "org.torproject.torbrowser/.App",
+   "schemes": [
+    "torbrowser"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "torbrowser://"
+  },
+  {
+   "package": "org.videolan.vlc",
+   "main": "org.videolan.vlc/.StartActivity",
+   "schemes": [
+    "ftp",
+    "ftpes",
+    "ftps",
+    "httplive",
+    "icyx",
+    "mms",
+    "mmsh",
+    "rtmp",
+    "rtmpe",
+    "rtmps"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "vlc://"
+  },
+  {
+   "package": "yesmadamservices.app.com.yesmadamservices",
+   "main": "yesmadamservices.app.com.yesmadamservices/.PrimaryIconActivity",
+   "schemes": [
+    "fbconnect",
+    "mailto",
+    "otpless.bx8liyc01yxpf4obna7o"
+   ],
+   "tier": "intent",
+   "lane": "appmap_open",
+   "hint": "fbconnect://"
+  },
+  {
+   "package": "com.amazon.sellermobile.android",
+   "main": "com.amazon.sellermobile.android/com.amazon.mShop.home.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.arkanefans.servllama",
+   "main": "com.arkanefans.servllama/.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.google.android.apps.bard",
+   "main": "com.google.android.apps.bard/.shellapp.BardEntryPointActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.google.android.apps.cloudconsole",
+   "main": "com.google.android.apps.cloudconsole/.common.ExternalMainContainerActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.google.android.apps.docs.editors.docs",
+   "main": "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.google.android.apps.docs.editors.sheets",
+   "main": "com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.google.android.apps.docs.editors.slides",
+   "main": "com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.app.NewMainProxyActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.google.android.apps.subscriptions.red",
+   "main": "com.google.android.apps.subscriptions.red/.LauncherActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.jpl.jiomart",
+   "main": "com.jpl.jiomart/.MainActivityDefault",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.localllm.app",
+   "main": "com.localllm.app/.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.mgmotor.customerapp",
+   "main": "com.mgmotor.customerapp/.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.niki914.zafiro",
+   "main": "com.niki914.zafiro/.app.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.omarqaterge.hermesmobile",
+   "main": "com.omarqaterge.hermesmobile/.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.saicmotor.iov.india",
+   "main": "com.saicmotor.iov.india/com.saicmotor.ismartthai.ui.SplashActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.termux",
+   "main": "com.termux/.app.TermuxActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.termux.api",
+   "main": "com.termux.api/.activities.TermuxAPILauncherActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.termux.boot",
+   "main": "com.termux.boot/.BootActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.termux.widget",
+   "main": "com.termux.widget/.activities.TermuxWidgetLauncherActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "com.teslor.sms_telebot",
+   "main": "com.teslor.sms_telebot/.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "io.github.mangi.eta",
+   "main": "io.github.mangi.eta/.ui.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "moe.shizuku.privileged.api",
+   "main": "moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "namo.social.app",
+   "main": "namo.social.app/com.onenamo.app.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "namo.social.app.test",
+   "main": "namo.social.app.test/com.onenamo.app.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "org.chromium.webapk.a39861755e2ba1112_v2",
+   "main": "org.chromium.webapk.a39861755e2ba1112_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "org.chromium.webapk.ab51343737117d8f9_v2",
+   "main": "org.chromium.webapk.ab51343737117d8f9_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "org.torproject.android",
+   "main": "",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "org.woheller69.browser",
+   "main": "org.woheller69.browser/de.baumann.browser.activity.BrowserActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "top.tinysoft.fakegps",
+   "main": "top.tinysoft.fakegps/.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "tv.cleanyour.app",
+   "main": "tv.cleanyour.app/.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  },
+  {
+   "package": "vladyslavpohrebniakov.txtpad",
+   "main": "vladyslavpohrebniakov.txtpad/.main.MainActivity",
+   "schemes": [],
+   "tier": "ui",
+   "lane": "appmap_screen"
+  }
+ ]
+}
