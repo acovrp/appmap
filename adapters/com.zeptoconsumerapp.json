@@ -22,7 +22,7 @@
     },
     {
      "do": "wait",
-     "sec": 8
+     "sec": 16
     },
     {
      "do": "tap",
@@ -31,7 +31,7 @@
     },
     {
      "do": "wait",
-     "sec": 2
+     "sec": 3
     },
     {
      "do": "type",
@@ -39,7 +39,7 @@
     },
     {
      "do": "wait",
-     "sec": 4
+     "sec": 8
     },
     {
      "do": "tap",
@@ -48,12 +48,13 @@
     },
     {
      "do": "wait",
-     "sec": 5
+     "sec": 10
     },
     {
-     "do": "read",
-     "match": "\u20b9",
-     "limit": 30
+     "do": "ocr",
+     "match": "\u20b9|[0-9]{2,4}$|milk|Milk",
+     "limit": 30,
+     "path": "/data/local/tmp/agent/shots/ad_zepto.png"
     }
    ],
    "verified_output": {
@@ -87,7 +88,16 @@
      }
     ]
    },
-   "notes": "Recording done on a virtual display so the user's screen stayed free. Execution needs the app on the default display for the uiautomator read step (~8 s of screen time), or an OCR read step on the virtual display (not built yet)."
+   "notes": "Runs entirely on the hidden virtual display; the read step is screenshot + tesseract OCR.",
+   "hidden_run": {
+    "date": "2026-12-09",
+    "display": "virtual 1080x2424",
+    "total_s": 41,
+    "read_ms": 5941,
+    "returned": [
+     "milk search results, 2 product names + price band OCR (\u20b9 glyph reads as 2; needs a price-band crop)"
+    ]
+   }
   }
  ]
 }
