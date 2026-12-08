@@ -1,1 +1,6 @@
-{"package": "com.reddit.frontpage", "framework": "native"}
+{
+ "schema": "appmap-code/1",
+ "package": "com.reddit.frontpage",
+ "framework": "native",
+ "ms": 0
+}

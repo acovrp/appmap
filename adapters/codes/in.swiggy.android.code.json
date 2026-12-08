@@ -1,1 +1,6 @@
-{"package": "in.swiggy.android", "framework": "native"}
+{
+ "schema": "appmap-code/1",
+ "package": "in.swiggy.android",
+ "framework": "native",
+ "ms": 0
+}
