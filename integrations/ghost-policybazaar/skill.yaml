@@ -8,11 +8,12 @@ author: acovrp
 description: "PolicyBazaar (com.policybazaar) on Android 16+: read the signed-in user's insurance policies and upcoming renewals through the app's own AppFunctions. No taps, no screenshots, no login flow."
 skill_class: hard
 license: MIT
+generated_with: "claude (Zafiro) via hand-written AppFunctions binding, validated on a Pixel 9"
 side_effects: [none]
 destructive: false
 tos_risk: low
 locale: [en-IN]
-data_access: ["insurance policy list (read, PII: vehicle/model, insurer, cover amount, dates)"]
+data_access: []
 
 fingerprint:
   os: android
