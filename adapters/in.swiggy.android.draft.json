@@ -1,0 +1,274 @@
+{
+ "schema": "appmap-adapter/1",
+ "package": "in.swiggy.android",
+ "status": "draft",
+ "evidence": {
+  "paths": [
+   "/-/",
+   "/-1",
+   "/-8",
+   "/-9",
+   "/-b",
+   "/-f",
+   "/-l",
+   "/-n",
+   "/-o",
+   "/-p",
+   "/-q",
+   "/-r0"
+  ],
+  "api_routes": [
+   "/-/",
+   "/-1",
+   "/-8",
+   "/-9",
+   "/-b",
+   "/-f",
+   "/-l",
+   "/-n",
+   "/-o",
+   "/-p",
+   "/-q",
+   "/-r0"
+  ],
+  "labels": [
+   "ACCOUNT",
+   "ACCOUNTS",
+   "ACTVAutoSizeHelper",
+   "AccountAccessor",
+   "AccountDeleted",
+   "AccountDisabled",
+   "AccountFragment",
+   "AccountNotPresent",
+   "AccountScreenUtil",
+   "AdaptiveTrackSelection",
+   "Add to cart",
+   "Add to wishlist"
+  ]
+ },
+ "actions": [
+  {
+   "id": "open_",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-/"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_1",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-1"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_8",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-8"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_9",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-9"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_b",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-b"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_f",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-f"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_l",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-l"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_n",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android://-n"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "goto_add_to_cart",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android"
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "tap",
+     "text": "Add to cart"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "goto_addtocart",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android"
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "tap",
+     "text": "AddToCart"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "goto_aisearchloadercomposebinder",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "in.swiggy.android"
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "tap",
+     "text": "AiSearchLoaderComposeBinder"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  }
+ ],
+ "note": "draft from static code read: verify each action on a device, then flip status to verified"
+}

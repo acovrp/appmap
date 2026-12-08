@@ -1,0 +1,274 @@
+{
+ "schema": "appmap-adapter/1",
+ "package": "com.myntra.android",
+ "status": "draft",
+ "evidence": {
+  "paths": [
+   "/--f",
+   "/-61",
+   "/-8",
+   "/-b",
+   "/-f",
+   "///x",
+   "//1",
+   "//6",
+   "//7",
+   "//n0",
+   "//secondary-dex",
+   "/06"
+  ],
+  "api_routes": [
+   "/--f",
+   "/-61",
+   "/-8",
+   "/-b",
+   "/-f",
+   "///x",
+   "//1",
+   "//6",
+   "//7",
+   "//n0",
+   "//secondary-dex",
+   "/06"
+  ],
+  "labels": [
+   "ACCOUNT",
+   "ACCOUNTING",
+   "ACTVAutoSizeHelper",
+   "AccessibilityHelper",
+   "Account cannot be null",
+   "AccountAccessor",
+   "AccountChangeEventCreator",
+   "AccountChooserOptions",
+   "AccountTransferMsgCreator",
+   "AddToCart",
+   "AndroidInfoHelpers",
+   "AppCompatEmojiHelper"
+  ]
+ },
+ "actions": [
+  {
+   "id": "open_f",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://--f"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_61",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://-61"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_8",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://-8"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_b",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://-b"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_f",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://-f"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_x",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://x"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_1",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://1"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_6",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android://6"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "goto_addtocart",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android"
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "tap",
+     "text": "AddToCart"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "goto_archived_orders_page",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android"
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "tap",
+     "text": "Archived Orders Page"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "goto_binarysearchseekmap",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.myntra.android"
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "tap",
+     "text": "BinarySearchSeekMap"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  }
+ ],
+ "note": "draft from static code read: verify each action on a device, then flip status to verified"
+}

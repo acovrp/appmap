@@ -1,0 +1,196 @@
+{
+ "schema": "appmap-adapter/1",
+ "package": "com.reddit.frontpage",
+ "status": "draft",
+ "evidence": {
+  "paths": [
+   "/-0",
+   "/-8",
+   "/-g",
+   "/-i",
+   "/-n",
+   "/-p",
+   "/-y",
+   "/-z",
+   "//-",
+   "///",
+   "//0",
+   "//5"
+  ],
+  "api_routes": [
+   "/-0",
+   "/-8",
+   "/-g",
+   "/-i",
+   "/-n",
+   "/-p",
+   "/-y",
+   "/-z",
+   "//-",
+   "///",
+   "//0",
+   "//5"
+  ],
+  "labels": [
+   "ACCOUNT",
+   "ACCOUNTED",
+   "Account",
+   "Account with id ",
+   "AccountAgeRestrictionError",
+   "AccountAnonymous",
+   "AccountBacked",
+   "AccountChanged",
+   "AccountCreateConfirmation",
+   "AccountDetailsInputScreen",
+   "AccountGenderCategory",
+   "AccountGenderType"
+  ]
+ },
+ "actions": [
+  {
+   "id": "open_0",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-0"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_8",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-8"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_g",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-g"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_i",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-i"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_n",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-n"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_p",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-p"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_y",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-y"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_z",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.reddit.frontpage://-z"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  }
+ ],
+ "note": "draft from static code read: verify each action on a device, then flip status to verified"
+}

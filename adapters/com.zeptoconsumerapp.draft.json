@@ -1,0 +1,222 @@
+{
+ "schema": "appmap-adapter/1",
+ "package": "com.zeptoconsumerapp",
+ "status": "draft",
+ "evidence": {
+  "paths": [
+   "/-1u",
+   "/-_",
+   "/-l",
+   "/-n0",
+   "/-q",
+   "/-v",
+   "///",
+   "//0",
+   "//8",
+   "//9",
+   "//d",
+   "//i"
+  ],
+  "api_routes": [
+   "/-1u",
+   "/-_",
+   "/-l",
+   "/-n0",
+   "/-q",
+   "/-v",
+   "///",
+   "//0",
+   "//8",
+   "//9",
+   "//d",
+   "//i"
+  ],
+  "labels": [
+   "ACCOUNTING",
+   "AudioTrack init failed ",
+   "BatteryChrgTracker",
+   "BatteryNotLowTracker",
+   "Categories",
+   "Category",
+   "CategoryList",
+   "CategoryMode",
+   "ConstraintTracker",
+   "ContentEncodingOrder ",
+   "DataStorageHelper",
+   "DelayedWorkTracker"
+  ]
+ },
+ "actions": [
+  {
+   "id": "open_1u",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://-1u"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://-_"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_l",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://-l"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_n0",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://-n0"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_q",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://-q"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_v",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://-v"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "open_0",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp://0"
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  },
+  {
+   "id": "goto_contentencodingorder_",
+   "status": "draft",
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp"
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "tap",
+     "text": "ContentEncodingOrder "
+    },
+    {
+     "do": "wait",
+     "sec": 3
+    },
+    {
+     "do": "read",
+     "limit": 25
+    }
+   ]
+  }
+ ],
+ "note": "draft from static code read: verify each action on a device, then flip status to verified"
+}
