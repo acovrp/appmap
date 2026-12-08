@@ -75,3 +75,13 @@ Current tiers: **typed 14**, **intent 138** (deep link only), **ui 30**.
 ## License
 
 MIT (see LICENSE). "Android", "AppFunctions" and app names are trademarks of their owners; this repo is not affiliated with them.
+
+## Status values (per app record)
+
+| status | meaning |
+|---|---|
+| `ok` | vocabulary found (or AppFunctions present) and quality gate passed |
+| `thin` | app is installed but exposes little: reason recorded (small vocabulary, webapk, sub-bundle only) |
+| `uninstalled` | app was on the device when the index was built, gone at verification |
+
+Coverage is reported against **installed** apps only: `173/173 installed apps verified`, 9 records marked `uninstalled`.

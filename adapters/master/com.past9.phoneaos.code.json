@@ -8,6 +8,8 @@
   "wear"
  ],
  "sources": [],
- "status": "thin",
- "reason": "apk not readable"
+ "status": "uninstalled",
+ "reason": "not installed on device at verification time",
+ "api_actions": [],
+ "routes": []
 }
