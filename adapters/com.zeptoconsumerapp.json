@@ -1,0 +1,93 @@
+{
+ "schema": "appmap-adapter/1",
+ "package": "com.zeptoconsumerapp",
+ "brand": "Zepto",
+ "status": "recorded",
+ "recorded_on": "2026-12-09 \u00b7 Pixel 9 \u00b7 Android 17 \u00b7 hidden virtual display (user screen untouched)",
+ "screen": "1080x2424",
+ "actions": [
+  {
+   "id": "search_products",
+   "title": "Search products with prices",
+   "params": {
+    "query": {
+     "type": "string",
+     "required": true
+    }
+   },
+   "steps": [
+    {
+     "do": "open",
+     "target": "com.zeptoconsumerapp"
+    },
+    {
+     "do": "wait",
+     "sec": 8
+    },
+    {
+     "do": "tap",
+     "x": 455,
+     "y": 318
+    },
+    {
+     "do": "wait",
+     "sec": 2
+    },
+    {
+     "do": "type",
+     "arg": "query"
+    },
+    {
+     "do": "wait",
+     "sec": 4
+    },
+    {
+     "do": "tap",
+     "x": 320,
+     "y": 1801
+    },
+    {
+     "do": "wait",
+     "sec": 5
+    },
+    {
+     "do": "read",
+     "match": "\u20b9",
+     "limit": 30
+    }
+   ],
+   "verified_output": {
+    "query": "milk",
+    "items": [
+     {
+      "name": "Humpy A2 Cow Fresh Milk | Pouch",
+      "price": 46,
+      "mrp": 49,
+      "unit": "1 pack (500 ml)"
+     },
+     {
+      "name": "Amul Moti Toned Milk | 90 Days Shelf life",
+      "price": 34,
+      "unit": "1 pack (450 ml)"
+     },
+     {
+      "name": "Akshayakalpa Organic Pasteurized Cow Milk",
+      "price": 52,
+      "unit": "1 pack (500 ml)"
+     },
+     {
+      "name": "Amul A2 Buffalo Fresh Milk",
+      "price": 42,
+      "unit": "1 pack (500 ml)"
+     },
+     {
+      "name": "Amul A2 Gir Cow Fresh Milk",
+      "price": 85,
+      "unit": "1 pc (1 L)"
+     }
+    ]
+   },
+   "notes": "Recording done on a virtual display so the user's screen stayed free. Execution needs the app on the default display for the uiautomator read step (~8 s of screen time), or an OCR read step on the virtual display (not built yet)."
+  }
+ ]
+}
