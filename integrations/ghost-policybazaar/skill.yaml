@@ -1,0 +1,75 @@
+# Ghost in the Droid: PolicyBazaar (Android 17 AppFunctions - no taps at all)
+# PolicyBazaar (com.policybazaar) publishes typed AppFunctions on Android 16+. This skill
+# calls them over adb shell, so the agent reads insurance data without opening the UI.
+
+name: policybazaar
+version: 1.0.0
+author: acovrp
+description: "PolicyBazaar (com.policybazaar) on Android 16+: read the signed-in user's insurance policies and upcoming renewals through the app's own AppFunctions. No taps, no screenshots, no login flow."
+skill_class: hard
+license: MIT
+side_effects: [none]
+destructive: false
+tos_risk: low
+locale: [en-IN]
+data_access: ["insurance policy list (read, PII: vehicle/model, insurer, cover amount, dates)"]
+
+fingerprint:
+  os: android
+  os_version: ">=16"
+  hardware: "google/Pixel 9"
+  app_package: com.policybazaar
+  app_version: ">=2026.0"
+  requires_appfunctions: true
+
+repo_url: "https://github.com/ghost-in-the-droid/android-agent"
+skill_path: "skillhub/acovrp/policybazaar"
+
+popup_detectors: []
+
+actions:
+  - name: list_policies
+    description: "Every policy the signed-in user holds (active and expired), as structured JSON."
+    ref_prompt: "List my insurance policies in PolicyBazaar"
+    params:
+      - {name: include_expired, type: bool, required: false, default: true}
+    steps:
+      - python_action: "helpers:list_policies"
+    end_state_validator:
+      all_of:
+        - {kind: custom_python, function: "helpers:policies_ok"}
+    test_case:
+      ref_prompt_variants:
+        - "what insurance policies do I have"
+        - "show my PolicyBazaar policies"
+      expected_success: true
+
+  - name: upcoming_renewals
+    description: "Policies renewing within N days."
+    ref_prompt: "Which of my policies are up for renewal in the next 30 days?"
+    params:
+      - {name: within_days, type: int, required: false, default: 30}
+    steps:
+      - python_action: "helpers:upcoming_renewals"
+    end_state_validator:
+      all_of:
+        - {kind: custom_python, function: "helpers:renewals_ok"}
+    test_case:
+      ref_prompt_variants:
+        - "renewals coming up"
+      expected_success: true
+
+  - name: open_policy
+    description: "Open one policy's detail screen in the app (navigation only)."
+    ref_prompt: "Open my MG Astor policy in PolicyBazaar"
+    params:
+      - {name: policy_id, type: str, required: true}
+    steps:
+      - python_action: "helpers:open_policy"
+    end_state_validator:
+      all_of:
+        - {kind: package_foreground, value: com.policybazaar}
+    test_case:
+      ref_prompt_variants:
+        - "show me my policy 1395660495"
+      expected_success: true
