@@ -1,0 +1,482 @@
+{
+ "app.away.travel": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "cards.uni.app.credit": [
+  "play_integrity",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "co.giva.jewellery": [
+  "bouncer",
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.Dominos": [
+  "play_integrity",
+  "akamai",
+  "perimeterx"
+ ],
+ "com.agoda.mobile.consumer": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx"
+ ],
+ "com.airbnb.android": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "datadome",
+  "perimeterx",
+  "recaptcha",
+  "threatmetrix",
+  "fingerprint"
+ ],
+ "com.amazon.avod.thirdpartyclient": [
+  "akamai",
+  "perimeterx"
+ ],
+ "com.amazon.mp3": [
+  "bouncer",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.application.zomato": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.application.zomato.district": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.aranoah.healthkart.plus": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.bets.airindia.ui": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.bhfl": [
+  "play_integrity",
+  "recaptcha"
+ ],
+ "com.bigbasket.mobileapp": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.binance.dev": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "threatmetrix",
+  "fingerprint"
+ ],
+ "com.caratlane.android": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.cleartrip.android": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.creditcard.onecard": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.csam.icici.bank.imobile": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.done.faasos": [
+  "fingerprint"
+ ],
+ "com.dreamplug.androidapp": [
+  "play_integrity",
+  "safetynet",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.easemytrip.android": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.facebook.adsmanager": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.facebook.katana": [
+  "bouncer",
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "cloudflare",
+  "datadome",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.facebook.orca": [
+  "bouncer",
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.facebook.pages.app": [
+  "bouncer",
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "cloudflare",
+  "datadome",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.fitbit.FitbitMobile": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.flipkart.android": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.goibibo": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.google.android.apps.nbu.paisa.user": [
+  "play_integrity",
+  "recaptcha"
+ ],
+ "com.grofers.customerapp": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.il.mcdelivery": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.instagram.android": [
+  "bouncer",
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.jpl.jiomart": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx"
+ ],
+ "com.kotak.bank.mobile": [
+  "bouncer",
+  "play_integrity",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.lenskart.app": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.linkedin.android": [
+  "aws_waf",
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.makemytrip": [
+  "bouncer",
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.marriott.mrt": [
+  "akamai",
+  "perimeterx"
+ ],
+ "com.mobikwik_new": [
+  "play_integrity",
+  "safetynet",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.mobond.mindicator": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.myntra.android": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.netflix.mediaclient": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "threatmetrix"
+ ],
+ "com.olacabs.customer": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.olx.southasia": [
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.ownly.customer": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.paisabazaar": [
+  "bouncer",
+  "play_integrity",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.phonepe.app": [
+  "play_integrity",
+  "safetynet",
+  "perimeterx"
+ ],
+ "com.policybazaar": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.rapido.passenger": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.rbl.rblmycard": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.rblbank.mobank": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.reddit.frontpage": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.rewardstyle.liketoknowit": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.ril.ajio": [
+  "bouncer",
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.savesage.club": [
+  "play_integrity",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.spotify.music": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.tatadigital.tcp": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.truecaller": [
+  "play_integrity",
+  "safetynet",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.tul.tatacliq": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.ubercab": [
+  "play_integrity",
+  "safetynet",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.vistana.app.marriott": [
+  "bouncer",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "com.whatsapp": [
+  "bouncer",
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "com.zeptoconsumerapp": [
+  "aws_waf",
+  "bouncer",
+  "play_integrity",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "com.zerodha.kite3": [],
+ "in.amazon.mShop.android.shopping": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "in.burgerking.android": [
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "in.org.npci.upiapp": [
+  "play_integrity",
+  "safetynet",
+  "perimeterx"
+ ],
+ "in.startv.hotstar": [
+  "bouncer",
+  "play_integrity",
+  "akamai",
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "in.swiggy.android": [
+  "aws_waf",
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "perimeterx",
+  "fingerprint"
+ ],
+ "in.upstox.app": [
+  "play_integrity",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "in.zeta.android": [
+  "play_integrity",
+  "safetynet",
+  "perimeterx",
+  "recaptcha"
+ ],
+ "net.skyscanner.android.main": [
+  "perimeterx",
+  "recaptcha",
+  "fingerprint"
+ ],
+ "org.cris.aikyam": [
+  "play_integrity",
+  "safetynet",
+  "akamai",
+  "recaptcha"
+ ],
+ "org.telegram.messenger": [
+  "play_integrity",
+  "safetynet",
+  "recaptcha"
+ ],
+ "org.videolan.vlc": [
+  "perimeterx"
+ ]
+}

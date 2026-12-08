@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AppMap for app developers — ship your app to every AI agent</title>
+<style>
+:root{--bg:#0a0b0d;--card:#111317;--line:#22252b;--txt:#eceef2;--dim:#868c96;--acc:#c9ff3d;--ok:#7ee787;--warn:#ffb347}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:15px/1.55 -apple-system,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;gap:10px;height:62px;border-bottom:1px solid var(--line)}
+.logo{width:20px;height:20px;border-radius:5px;background:var(--acc)}
+.brand{font-weight:650;letter-spacing:-.2px}
+.dev{margin-left:10px;font-size:11px;color:var(--dim);border:1px solid var(--line);padding:3px 8px;border-radius:999px}
+.live{margin-left:auto;font-size:11px;color:var(--ok);border:1px solid #1e3a22;background:#0f1a11;padding:3px 8px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--ok)}
+h1{font-size:clamp(29px,5.6vw,46px);line-height:1.06;letter-spacing:-1.5px;font-weight:680;margin:48px 0 14px}
+h1 em{font-style:normal;color:var(--acc)}
+.sub{color:var(--dim);font-size:16.5px;max-width:660px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:34px 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:17px}
+.step b{display:block;font-size:11px;color:var(--acc);letter-spacing:1px;margin-bottom:7px}
+.step h3{font-size:14.5px;margin-bottom:5px;font-weight:620}
+.step p{color:var(--dim);font-size:13px}
+section{margin:44px 0}
+h2{font-size:12.5px;text-transform:uppercase;letter-spacing:1.2px;color:var(--dim);font-weight:600;margin-bottom:13px}
+pre{background:#0d0f12;border:1px solid var(--line);border-radius:10px;padding:15px;overflow-x:auto;font:12.3px/1.6 ui-monospace,"SF Mono",Menlo,monospace;color:#ccd1d8}
+pre .k{color:var(--acc)}pre .c{color:#6b7280}pre .g{color:#7ee787}pre .r{color:#ff8080}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.6px}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.note{border-left:2px solid var(--acc);padding:11px 14px;background:#101506;border-radius:0 8px 8px 0;color:#cfe3a8;font-size:13.3px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:17px}
+.card h3{font-size:14.5px;margin-bottom:5px}.card p{color:var(--dim);font-size:13px}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:19px}
+.price.hot{border-color:#3d4a1c}
+.price .amt{font-size:26px;letter-spacing:-1px;font-weight:660;margin:6px 0 2px}
+.price .per{font-size:11.5px;color:var(--dim);margin-bottom:12px}
+.price ul{list-style:none;font-size:12.8px;color:#c2c7ce}
+.price li{padding:5px 0;border-top:1px solid #1b1e24}.price li:first-child{border:0}
+footer{border-top:1px solid var(--line);margin-top:52px;padding:22px 0 52px;color:var(--dim);font-size:12px;display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.steps,.grid2,.prices{grid-template-columns:1fr}}
+</style></head><body>
+<div class="wrap">
+<header><div class="logo"></div><div class="brand">AppMap</div><div class="dev">for app developers</div>
+<div class="live"><span class="dot"></span>registry live · 82 actions</div></header>
+
+<h1>Ship your app to every AI agent.<br><em>One manifest.</em></h1>
+<p class="sub">Declare what your app can do. We verify it on a real device, list it in the index, and every MCP agent — Claude, ChatGPT, Cursor, Codex — can call it as a tool. The call runs <b>inside your app</b>, on the user's phone, with the user's own session. No scraping, no reverse engineering, no data leaves the device.</p>
+
+<div class="steps">
+<div class="step"><b>01 · DECLARE</b><h3>Write appmap.manifest.json</h3><p>Action id, params schema, return shape, read-only flag, SLA. 20 lines per action.</p></div>
+<div class="step"><b>02 · VERIFY</b><h3>We gate it, live</h3><p>Our verifier runs every read-only action against the real device: shape, latency, no GUI.</p></div>
+<div class="step"><b>03 · LISTED</b><h3>Agents can call it</h3><p>Your actions appear in the index with measured latency and a health check.</p></div>
+</div>
+
+<section>
+<h2>The gate is the product (real verifier output)</h2>
+<pre><span class="c">$ python3 verify.py appmap.manifest.json</span>
+verifying PolicyBazaar (com.policybazaar) - 2 actions
+  list_my_policies     <span class="g">ok</span>     345 ms  returns=1
+  upcoming_renewals    <span class="g">ok</span>     184 ms  returns=1
+<span class="k">LISTED</span> - all read-only actions passed on live device
+
+<span class="c"># and it fails loudly when an app is not really ready:</span>
+  <span class="r">REJECTED</span> (live)
+  <span class="r">-</span> list_my_policies: empty payload - pass explicit params or mark optional
+  <span class="r">-</span> open_policy: mutating action needs sla_ms &gt;= 1000 (human approval window)</pre>
+</section>
+
+<section>
+<h2>What a publisher writes</h2>
+<pre>{
+  <span class="k">"app"</span>: { "package": "com.policybazaar", "name": "PolicyBazaar", "category": "insurance" },
+  <span class="k">"actions"</span>: [{
+    "id": "upcoming_renewals",
+    "title": "Upcoming renewals",
+    "function": "expo.modules.appactions.PolicybazaarAppFunctions#getUpcomingRenewals",
+    "params": { "withinDays": { "type": "integer", "required": true, "default": 365 } },
+    "returns": { "type": "array", "item": { "policyId": "string", "daysUntilExpiry": "number" } },
+    "read_only": true, "sla_ms": 500
+  }]
+}</pre>
+<div class="grid2" style="margin-top:13px">
+<div class="card"><h3>Runs in your process</h3><p>We call your AppFunction on the user's device. Your session, your rate limits, your auth. Nothing is proxied through us.</p></div>
+<div class="card"><h3>Read-only by default</h3><p>Mutating actions require an approval window (sla_ms ≥ 1000) and are never auto-executed by the verifier.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Why publishers list</h2>
+<table>
+<tr><th>you get</th><th>why it matters</th></tr>
+<tr><td>Distribution to agents</td><td>Your app becomes a tool inside Claude / ChatGPT / Cursor, on every user's own phone.</td></tr>
+<tr><td>Verified badge</td><td>Measured latency + shape check on a real device — not a claim, a test.</td></tr>
+<tr><td>Call analytics</td><td>Which actions agents actually use; where they fail; drift alerts on your own releases.</td></tr>
+<tr><td>No data liability</td><td>Answers are produced on-device. We never see the payload beyond the metrics.</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Publisher pricing</h2>
+<div class="prices">
+<div class="price"><div>Listed</div><div class="amt">Free</div><div class="per">up to 5 actions</div>
+<ul><li>Manifest + verifier</li><li>Index listing</li><li>Monthly health check</li></ul></div>
+<div class="price hot"><div>Verified</div><div class="amt">₹9,999<span style="font-size:11.5px;color:#868c96">/mo</span></div><div class="per">unlimited actions</div>
+<ul><li>Live verifier on every release</li><li>Drift alerts within 24 h</li><li>Priority placement in agent routing</li><li>Call analytics dashboard</li></ul></div>
+<div class="price"><div>Platform</div><div class="amt">Custom</div><div class="per">banking / health / gov</div>
+<ul><li>Approval flow + audit log</li><li>On-prem verifier</li><li>Contractual SLA</li></ul></div>
+</div>
+</section>
+
+<section>
+<div class="note"><b>Current coverage, honestly:</b> 14 apps / 82 actions are listed today (13 Google/system + PolicyBazaar). The gateway is open — the index grows as publishers ship manifests, not as we reverse-engineer.</div>
+</section>
+
+<footer><span>AppMap · dev portal · Pixel 9 / Android 17</span><span>Verify command output is real, run 9 Dec 2026</span></footer>
+</div></body></html>

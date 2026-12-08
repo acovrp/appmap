@@ -1,5 +1,11 @@
 # AppMap
 
+> **Start here:** [`RESEARCH.md`](RESEARCH.md) for the measured facts, [`STATE.md`](STATE.md) for what works and
+> what does not, [`SPEC.md`](SPEC.md) for the manifest contract.
+
+## Read this first
+
+
 **Every app on an Android phone, as a tool an AI agent can call.**
 
 AppMap turns installed apps into typed MCP tools. Two lanes:

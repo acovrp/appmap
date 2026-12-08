@@ -62,7 +62,7 @@ actions:
 
   - name: open_policy
     description: "Open one policy's detail screen in the app (navigation only)."
-    ref_prompt: "Open my MG Astor policy in PolicyBazaar"
+    ref_prompt: "Open my Vehicle A policy in PolicyBazaar"
     params:
       - {name: policy_id, type: str, required: true}
     steps:
@@ -72,5 +72,5 @@ actions:
         - {kind: package_foreground, value: com.policybazaar}
     test_case:
       ref_prompt_variants:
-        - "show me my policy 1395660495"
+        - "show me my policy POLICY_ID_REDACTED"
       expected_success: true

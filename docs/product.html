@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AppMap — the app capability index for agents</title>
+<style>
+:root{--bg:#0a0b0d;--card:#111317;--line:#22252b;--txt:#eceef2;--dim:#868c96;--acc:#c9ff3d;--ok:#7ee787}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:15px/1.55 -apple-system,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;gap:10px;height:62px;border-bottom:1px solid var(--line)}
+.logo{width:20px;height:20px;border-radius:5px;background:var(--acc)}
+.brand{font-weight:650;letter-spacing:-.2px}
+.live{margin-left:12px;font-size:11px;color:var(--ok);border:1px solid #1e3a22;background:#0f1a11;padding:3px 8px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--ok)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:12.5px;color:var(--dim)}
+nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--txt)}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.04;letter-spacing:-1.7px;font-weight:680;margin:52px 0 14px}
+h1 em{font-style:normal;color:var(--acc)}
+.sub{color:var(--dim);font-size:16.5px;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:36px 0}
+.stat{background:var(--card);padding:18px 16px}
+.stat b{display:block;font-size:25px;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.stat span{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.7px}
+section{margin:50px 0}
+h2{font-size:12.5px;text-transform:uppercase;letter-spacing:1.2px;color:var(--dim);font-weight:600;margin-bottom:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:17px}
+.card h3{font-size:14.5px;font-weight:620;margin-bottom:5px}
+.card p{color:var(--dim);font-size:13px}
+pre{background:#0d0f12;border:1px solid var(--line);border-radius:10px;padding:15px;overflow-x:auto;font:12.3px/1.65 ui-monospace,"SF Mono",Menlo,monospace;color:#ccd1d8}
+pre .k{color:var(--acc)}pre .c{color:#6b7280}pre .n{color:#7dd3fc}pre .g{color:#7ee787}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.6px}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:19px}
+.price.hot{border-color:#3d4a1c}
+.price .amt{font-size:30px;letter-spacing:-1.3px;font-weight:660;margin:6px 0 2px}
+.price .per{font-size:11.5px;color:var(--dim);margin-bottom:13px}
+.price ul{list-style:none;font-size:12.8px;color:#c2c7ce}
+.price li{padding:5px 0;border-top:1px solid #1b1e24}.price li:first-child{border:0}
+.tag{font-size:10px;color:var(--acc);border:1px solid #2f3a17;padding:2px 7px;border-radius:999px;float:right}
+.note{border-left:2px solid var(--acc);padding:11px 14px;background:#101506;border-radius:0 8px 8px 0;color:#cfe3a8;font-size:13.3px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 56px;color:var(--dim);font-size:12px;display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.grid2,.prices{grid-template-columns:1fr}nav{display:none}}
+</style></head><body>
+<div class="wrap">
+<header><div class="logo"></div><div class="brand">AppMap</div>
+<div class="live"><span class="dot"></span>live on this Pixel 9</div>
+<nav><a href="#proof">Proof</a><a href="#latency">Latency</a><a href="#pricing">Pricing</a></nav></header>
+
+<h1>Every app is already an API.<br><em>Agents couldn't reach it.</em></h1>
+<p class="sub">AppMap turns the apps on a phone into typed tools any MCP agent can call — Claude, ChatGPT, Codex, Cursor. No screenshots, no coordinates, no rented cloud phone. Your apps, your logins, your device.</p>
+
+<div class="stats">
+<div class="stat"><b>37<span style="font-size:13px">ms</span></b><span>MCP round trip</span></div>
+<div class="stat"><b>282<span style="font-size:13px">ms</span></b><span>real app call (median)</span></div>
+<div class="stat"><b>82</b><span>callable functions</span></div>
+<div class="stat"><b>522</b><span>apps indexed</span></div>
+</div>
+
+<section id="coverage">
+<h2>Every app, two lanes</h2>
+<table>
+<tr><th>lane</th><th>how</th><th>coverage</th><th class="num">speed</th></tr>
+<tr><td><b>Typed</b> · appmap_call</td><td>Android 17 AppFunctions registry — the app runs the function itself</td><td>14 apps / 82 functions</td><td class="num">160–430 ms</td></tr>
+<tr><td><b>Universal</b> · appmap_screen / tap / type / key / open</td><td>accessibility tree → numbered elements → real input events</td><td>every app that renders (522)</td><td class="num">tap 114 ms · type 223 ms · read 2.5–4.2 s</td></tr>
+</table>
+<div class="note" style="margin-top:13px"><b>Proven on an app with zero functions:</b> WhatsApp opened in 234 ms, screen read as 85 numbered elements in 4.2 s, search tapped in 114 ms, text typed in 223 ms — same MCP surface, no screenshots sent to a model.</div>
+</section>
+
+<section id="proof">
+<h2>Proof — a real third-party app, right now</h2>
+<pre><span class="c"># an MCP client calls the phone; the app is never opened</span>
+tools/call → appmap_call
+  package : com.policybazaar
+  function: ...PolicybazaarAppFunctions#listMyPolicies
+  params  : {"includeExpired": true}
+
+<span class="g">→ 15 policies in 282 ms (median of 5 runs)</span>
+
+{"policyId":"POLICY_ID_REDACTED","title":"<span class="k">Vehicle A</span>","insurer":"Oriental",
+ "insuranceType":"Car Insurance","coverAmountInr":<span class="k">COVER_REDACTED</span>,
+ "startDate":"2026-10-24","expiryDate":"2027-10-23","daysUntilExpiry":318,"isActive":true}
+
+{"policyId":"POLICY_ID_REDACTED","title":"Vehicle B","insurer":"United Insurance",
+ "expiryDate":"2024-05-17","daysUntilExpiry":-936,"isActive":false}
+<span class="c">...13 more</span></pre>
+<div class="grid2" style="margin-top:13px">
+<div class="card"><h3>Same data, other route</h3><p>Opening PolicyBazaar, tapping Policies, waiting for render: 6–15 s per step and it breaks on every redesign. The endpoint path does it in 282 ms with zero pixels.</p></div>
+<div class="card"><h3>Where the map comes from</h3><p>Android 17's AppFunctions registry (typed tools the app itself publishes) + a deep-link/intent index for apps that publish none. Refreshed live, cached 1 h.</p></div>
+</div>
+</section>
+
+<section id="latency">
+<h2>Measured on device, 9 Dec 2026</h2>
+<table>
+<tr><th>path</th><th>note</th><th class="num">median</th></tr>
+<tr><td>MCP transport</td><td>localhost JSON-RPC, token gated</td><td class="num">37 ms</td></tr>
+<tr><td>listMyPolicies (15 records)</td><td>third-party app, warm</td><td class="num">282 ms</td></tr>
+<tr><td>getUpcomingRenewals</td><td>same app, different function</td><td class="num">243 ms</td></tr>
+<tr><td>appmap_summary</td><td>82 functions / 14 apps, cached</td><td class="num">445 ms</td></tr>
+<tr><td>appmap_find</td><td>search across names + schemes</td><td class="num">545 ms</td></tr>
+<tr><td style="color:#868c96">GUI automation</td><td style="color:#868c96">screenshot → locate → tap → wait</td><td class="num" style="color:#868c96">6–15 s</td></tr>
+</table>
+</section>
+
+<section id="pricing">
+<h2>Pricing</h2>
+<div class="prices">
+<div class="price"><div>Free</div><div class="amt">₹0</div><div class="per">self-hosted connector</div>
+<ul><li>MCP server, your device</li><li>Registry + intent index</li><li>1 device</li></ul></div>
+<div class="price hot"><span class="tag">Most picked</span><div>Pro</div><div class="amt">₹1,499<span style="font-size:12px;color:#868c96">/mo</span></div><div class="per">per device · 10k calls</div>
+<ul><li>Hosted endpoint, zero setup</li><li>Map refreshed every 6 h</li><li>Drift alerts when an app changes</li><li>Latency dashboard</li></ul></div>
+<div class="price"><div>Team</div><div class="amt">₹7,999<span style="font-size:12px;color:#868c96">/mo</span></div><div class="per">5 devices · 100k calls</div>
+<ul><li>Everything in Pro</li><li>Shared map + audit log</li><li>Private app coverage requests</li><li>SSO</li></ul></div>
+</div>
+</section>
+
+<section>
+<h2>What we learned building it (and sell with)</h2>
+<div class="note"><b>Empty ≠ broken.</b> The same call returned <code>[]</code> and later 15 policies. Cause was a default parameter (<code>withinDays=0</code>), not a logout. AppMap now returns <code>status:"empty"</code> with the exact retry hint instead of a false error — that difference is the product.</div>
+</section>
+
+<footer><span>AppMap · Pixel 9 · Android 17 / API 37</span><span>Every number measured on device, not estimated</span></footer>
+</div></body></html>
